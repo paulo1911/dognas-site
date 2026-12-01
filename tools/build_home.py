@@ -148,6 +148,8 @@ PLAY = {'server': 'https://play.google.com/store/apps/details?id=com.dognas.serv
         'lite': 'https://play.google.com/store/apps/details?id=com.dognas.client.lite'}
 # DogNAS Client (Flutter) Play URL: the secondary CTA points to it and the Lite is the "lightweight alternative" (live since 2026-11-01).
 CLIENT_PLAY = 'https://play.google.com/store/apps/details?id=com.dognas.client'
+# Must match the live offer in the Play Console (70% off Pro): set to False and rebuild the day it ends.
+PRO_LAUNCH_OFFER = True
 def client_play(loc):
     """Play link of DogNAS Client with the same utm referrer the other store links carry (campaign = placement)."""
     return CLIENT_PLAY + ('&' if '?' in CLIENT_PLAY else '?') + 'referrer=utm_source%3Ddognas.app%26utm_medium%3Dwebsite%26utm_campaign%3D' + loc
@@ -253,6 +255,7 @@ T = {
    plans='Grátis para começar', planhead=('', 'Grátis', 'Pro'),
    rows=[('Armazenamento', '64 GB', 'Todo o aparelho'), ('Perfis', 'Casa + 2', 'Ilimitados'), ('Dispositivos pareados', '3', 'Ilimitados'), ('Performance', 'Boa', 'Máxima otimizada'), ('Transferências no app cliente, com o app fechado', 'Pausam', 'Continuam'), ('Após reiniciar', 'Toque para iniciar', 'Inicia sozinho')],
    plannote='DogNAS Pro: compra única, sem assinatura. O DogNAS Client e o DogNAS Client Lite são sempre gratuitos.',
+   offer_badge='Lançamento: 70% OFF', offer_note='Preço de lançamento do Pro com 70% de desconto: o valor aparece no app DogNAS, na compra pela Google Play.',
    apps='Os apps', app1='O servidor: instale no Android que vai guardar os arquivos.', app2='A versão leve do app de acesso: instale no celular para ver, enviar e baixar os arquivos.', app3='O app completo para acessar seus arquivos no Android: navegue, envie, baixe e visualize fotos, vídeos e PDFs. iPhone em breve.', privacy='Política de privacidade'),
  'en': dict(title='DogNAS — Android NAS server for your home', desc='Turn an Android phone, tablet or TV box into a home NAS server over Wi-Fi: photos, videos and documents kept at home. No cloud, no monthly fee.',
    h1='Your Android! Your private storage.', lead='Your compatible Android tablet, phone or TV box becomes a NAS server at home: keep and reach photos, videos and documents over Wi-Fi. No cloud, no monthly fee, and no hardware to buy.',
@@ -306,6 +309,7 @@ T = {
    plans='Free to start', planhead=('', 'Free', 'Pro'),
    rows=[('Storage', '64 GB', 'All of it'), ('Profiles', 'Home + 2', 'Unlimited'), ('Paired devices', '3', 'Unlimited'), ('Performance', 'Good', 'Maximum, optimized'), ('Client app transfers, with the app closed', 'Pause', 'Keep going'), ('After a reboot', 'Tap to start', 'Starts by itself')],
    plannote='DogNAS Pro: one-time purchase, no subscription. DogNAS Client and DogNAS Client Lite are always free.',
+   offer_badge='Launch offer: 70% off', offer_note='Pro is 70% off at launch: you see the price in the DogNAS app, when you buy through Google Play.',
    apps='The apps', app1='The server: install it on the Android that will keep your files.', app2='The lightweight access app: install it on your phone to browse, upload and download.', app3='The full app to reach your files on Android: browse, upload, download and preview photos, videos and PDFs. iPhone coming soon.', privacy='Privacy policy'),
  'es': dict(title='DogNAS — Servidor NAS en Android, en casa', desc='Convierte un móvil, tableta o TV box Android en un servidor NAS por Wi-Fi: fotos, vídeos y documentos en casa. Sin nube, sin cuotas mensuales.',
    h1='¡Tu Android! Tu almacenamiento privado.', lead='Tu tableta, móvil o TV box Android compatible se convierte en un servidor NAS en tu casa: guarda y accede a fotos, vídeos y documentos por Wi-Fi. Sin nube, sin cuotas mensuales y sin comprar equipo.',
@@ -359,6 +363,7 @@ T = {
    plans='Gratis para empezar', planhead=('', 'Gratis', 'Pro'),
    rows=[('Almacenamiento', '64 GB', 'Todo el dispositivo'), ('Perfiles', 'Casa + 2', 'Ilimitados'), ('Dispositivos vinculados', '3', 'Ilimitados'), ('Rendimiento', 'Bueno', 'Máximo optimizado'), ('Transferencias de la app cliente, con la app cerrada', 'Se pausan', 'Continúan'), ('Tras reiniciar', 'Toca para iniciar', 'Se inicia solo')],
    plannote='DogNAS Pro: compra única, sin suscripción. DogNAS Client y DogNAS Client Lite son siempre gratis.',
+   offer_badge='Lanzamiento: 70 % de descuento', offer_note='Pro tiene un 70 % de descuento de lanzamiento: el precio aparece en la app DogNAS, al comprar en Google Play.',
    apps='Las apps', app1='El servidor: instálalo en el Android que guardará los archivos.', app2='La versión ligera de la app de acceso: instálala en tu teléfono para ver, subir y descargar archivos.', app3='La app completa para acceder a tus archivos en Android: navega, sube, descarga y previsualiza fotos, vídeos y PDF. iPhone próximamente.', privacy='Política de privacidad'),
 }
 # Real photos from tools/build_photos.py (900 px wide WebP); sizes keep the layout from jumping.
@@ -395,7 +400,8 @@ for L, t in T.items():
     def band(i, loc):
         h, btn = t['bands'][i]
         return f'<div class="cta-band"><p>{h}</p><a class="btn primary" data-ev="server_store_click" data-loc="{loc}" href="{play("server", loc)}" rel="noopener">{btn}</a></div>'
-    goals = ''.join(f'<div class="goal goal-{i}"><span class="tag">{n}</span><h3>{tag}</h3><p>{txt}</p></div>' for i, (n, tag, txt) in enumerate(t['goals']))
+    offer = f'<span class="offer">{t["offer_badge"]}</span>' if PRO_LAUNCH_OFFER else ''
+    goals = ''.join(f'<div class="goal goal-{i}"><span class="tag">{n}</span>{offer if i == 1 else ""}<h3>{tag}</h3><p>{txt}</p></div>' for i, (n, tag, txt) in enumerate(t['goals']))
     req = ''.join(f'<div class="card"><h3>{h}</h3><p>{p}</p></div>' for h, p in t['req'])
     faq = ''.join(f'<details><summary>{q}</summary><p>{a}{blog_faq_link(L, base, i)}</p></details>' for i, (q, a) in enumerate(t['faq']))
     trust = ''.join(f'<a class="btn{" primary" if i == 0 else ""}" data-ev="support_click" data-loc="support_{i}" href="{u.format(EMAIL=EMAIL, base=base)}">{n}</a>' for i, (n, u) in enumerate(t['trust_links']))
@@ -451,7 +457,7 @@ for L, t in T.items():
 <h2>{t['plans_h2']}</h2>
 <div class="goals">{goals}</div>
 <div class="table-wrap"><table class="plans"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>
-<p class="note">{t['plannote']}</p>
+<p class="note">{t['plannote']}{' ' + t['offer_note'] if PRO_LAUNCH_OFFER else ''}</p>
 {band(1, 'mid_plans')}
 </section>
 <section id="tech" class="audience tech">

@@ -143,6 +143,7 @@ figure.real figcaption { margin-top:8px; }
 .goal { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; }
 .goal .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:3px 10px; border-radius:99px; border:1px solid var(--line); color:var(--muted); }
 .goal-1 { border-color:var(--red); } .goal-1 .tag { background:var(--btn); border-color:var(--btn); color:#fff; }
+.goal .offer { display:inline-block; margin-left:8px; font-size:12px; font-weight:700; padding:3px 10px; border-radius:99px; border:1px solid var(--green); color:var(--green); }
 .goal h3 { margin:12px 0 6px; } .goal p { margin:0; color:var(--muted); }
 .faq { display:grid; gap:10px; margin-top:14px; }
 .faq details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:2px 16px; }
