@@ -80,7 +80,7 @@ POLICY = {
 <li><b>Câmera</b> (DogNAS Client Lite e DogNAS Client): só para ler o QR Code de pareamento. As imagens são processadas no aparelho e não são guardadas nem enviadas.</li>
 <li><b>Acesso a arquivos / armazenamento</b> (DogNAS): guardar e ler os arquivos na pasta que você escolher. O acesso a todos os arquivos é opcional e serve para gravar direto na pasta, mais rápido; o app só usa a pasta DogNAS.</li>
 <li><b>Rede e Wi-Fi</b>: comunicação entre seus aparelhos na rede local e descoberta do servidor na mesma rede.</li>
-<li><b>Fotos e vídeos</b> (DogNAS Client): listar e ler as fotos e vídeos que você escolhe enviar ao seu DogNAS. Os arquivos vão só para o seu DogNAS; o app não os copia nem os envia a nenhum outro lugar.</li>
+<li><b>Fotos e vídeos</b> (DogNAS Client): listar e ler as fotos e vídeos que você escolhe enviar ao seu DogNAS e, se você ligar a cópia automática (Pro), os que ela cobre. Os arquivos vão só para o seu DogNAS; o app não os envia a nenhum outro lugar.</li>
 <li><b>Armazenamento</b> (DogNAS Client, Android 9 ou anterior): gravar na pasta Downloads os arquivos que você baixa do DogNAS. Em versões mais novas do Android não é necessária.</li>
 <li><b>Rede local</b> (DogNAS Client, iOS): o iOS pede a sua permissão para o app encontrar e conectar ao seu DogNAS no Wi-Fi de casa.</li>
 <li><b>Notificações e serviço em primeiro plano</b>: no DogNAS, manter a conexão com os seus aparelhos pareados enquanto o servidor está ligado (dispositivo conectado), com uma notificação fixa e o botão Parar; no DogNAS Client Lite, manter as transferências em andamento (sincronização de dados) e mostrar o progresso.</li>
@@ -122,7 +122,7 @@ POLICY = {
 <li><b>Camera</b> (DogNAS Client Lite and DogNAS Client): only to read the pairing QR Code. Frames are processed on the device, never stored or sent.</li>
 <li><b>Files / storage</b> (DogNAS): keep and read files in the folder you pick. All Files Access is optional and only used to write directly to the folder, faster; the app only uses the DogNAS folder.</li>
 <li><b>Network and Wi-Fi</b>: communication between your devices on the local network and finding the server on the same network.</li>
-<li><b>Photos and videos</b> (DogNAS Client): list and read the photos and videos you choose to send to your DogNAS. The files go only to your DogNAS; the app does not copy them or send them anywhere else.</li>
+<li><b>Photos and videos</b> (DogNAS Client): list and read the photos and videos you choose to send to your DogNAS and, if you turn on the automatic copy (Pro), the ones it covers. The files go only to your DogNAS; the app does not send them anywhere else.</li>
 <li><b>Storage</b> (DogNAS Client, Android 9 or earlier): write the files you download from your DogNAS to the Downloads folder. Not needed on newer Android versions.</li>
 <li><b>Local network</b> (DogNAS Client, iOS): iOS asks for your permission for the app to find and connect to your DogNAS on your home Wi-Fi.</li>
 <li><b>Notifications and foreground service</b>: in DogNAS, keep the connection to your paired devices while the server is on (connected device), with a persistent notification and a Stop button; in DogNAS Client Lite, keep transfers running (data sync) and show progress.</li>
@@ -164,7 +164,7 @@ POLICY = {
 <li><b>Cámara</b> (DogNAS Client Lite y DogNAS Client): solo para leer el código QR de vinculación. Las imágenes se procesan en el dispositivo y no se guardan ni se envían.</li>
 <li><b>Archivos / almacenamiento</b> (DogNAS): guardar y leer archivos en la carpeta que elijas. El acceso a todos los archivos es opcional y sirve para escribir directamente en la carpeta, más rápido; la app solo usa la carpeta DogNAS.</li>
 <li><b>Red y Wi-Fi</b>: comunicación entre tus dispositivos en la red local y localización del servidor en la misma red.</li>
-<li><b>Fotos y vídeos</b> (DogNAS Client): listar y leer las fotos y vídeos que eliges enviar a tu DogNAS. Los archivos van solo a tu DogNAS; la app no los copia ni los envía a ningún otro lugar.</li>
+<li><b>Fotos y vídeos</b> (DogNAS Client): listar y leer las fotos y vídeos que eliges enviar a tu DogNAS y, si activas la copia automática (Pro), los que ella cubre. Los archivos van solo a tu DogNAS; la app no los envía a ningún otro lugar.</li>
 <li><b>Almacenamiento</b> (DogNAS Client, Android 9 o anterior): guardar en la carpeta Descargas los archivos que descargas de tu DogNAS. En versiones más nuevas de Android no es necesario.</li>
 <li><b>Red local</b> (DogNAS Client, iOS): iOS pide tu permiso para que la app encuentre y se conecte a tu DogNAS en el Wi-Fi de casa.</li>
 <li><b>Notificaciones y servicio en primer plano</b>: en DogNAS, mantener la conexión con tus dispositivos vinculados mientras el servidor está encendido (dispositivo conectado), con una notificación fija y el botón Detener; en DogNAS Client Lite, mantener las transferencias en curso (sincronización de datos) y mostrar el progreso.</li>
