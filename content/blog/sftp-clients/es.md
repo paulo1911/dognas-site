@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-01
+updated: 2026-12-03
 ---
 DogNAS habla SFTP, así que cualquier programa que entienda ese protocolo puede acceder a los archivos de tu servidor. Esta guía muestra cómo conectar cuatro de los más usados y te ayuda a elegir. Si todavía no sabes qué es SFTP, empieza por [qué es SFTP](/es/blog/que-es-sftp-acceder-servidor-android/).
 
@@ -68,6 +68,28 @@ Para quien le gusta la automatización y los scripts.
 ![Pantalla de inicio de DogNAS Client Lite](assets/shots/es/lite-home.webp)
 ![Archivos de DogNAS en Client Lite](assets/shots/es/lite-files.webp)
 ![Cola de transferencias en el celular](assets/shots/es/lite-transfers.webp)
+
+## Por qué no aparece como unidad de red
+
+El Explorador de archivos de Windows y el Finder del Mac no se conectan a SFTP por sí solos, y DogNAS no ofrece el protocolo de carpeta de red de Windows (SMB). Por eso necesitas uno de los programas de arriba: lo abres, te conectas y copias, en lugar de buscar el servidor en "Red".
+
+## Si no se conecta
+
+1. **Mismo Wi-Fi.** El computador y el servidor deben estar en la misma red, y la app del servidor debe estar en ejecución.
+2. **Revisa la dirección otra vez.** En casa el router puede dar otra dirección al celular tras reiniciarse; lee de nuevo el host y el puerto en la pantalla "cómo conectar tu PC o iPhone" del servidor.
+3. **Red de invitados.** Algunos routers y repetidores aíslan los dispositivos de la red de invitados. Pon los dos en la red principal.
+4. **Errores al escribir.** Usuario y contraseña distinguen mayúsculas y minúsculas; cópialos de la pantalla del servidor.
+
+## Preguntas frecuentes
+
+?? ¿Puedo usarlo fuera de casa?
+No con esta guía: cubre el Wi-Fi de casa, con el computador y el servidor en la misma red.
+
+?? ¿Qué programa elijo si solo quiero copiar unos archivos?
+FileZilla en cualquier sistema, WinSCP en Windows o Cyberduck en Mac. Los tres tienen uso gratuito.
+
+?? ¿DogNAS ve las carpetas de mi computador?
+No. Tú copias archivos hacia y desde el servidor desde el programa; el servidor nunca navega por tu computador.
 
 ## Precauciones
 

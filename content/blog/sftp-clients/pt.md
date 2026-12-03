@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-01
+updated: 2026-12-03
 ---
 O DogNAS fala SFTP, então qualquer programa que entenda esse protocolo consegue acessar os arquivos do seu servidor. Este guia mostra como conectar quatro dos mais usados e ajuda a escolher. Se você ainda não sabe o que é SFTP, comece por [o que é SFTP](/blog/o-que-e-sftp-como-acessar-servidor-android/).
 
@@ -68,6 +68,28 @@ Para quem gosta de automação e scripts.
 ![Tela inicial do DogNAS Client Lite](assets/shots/pt/lite-home.webp)
 ![Arquivos do DogNAS no Client Lite](assets/shots/pt/lite-files.webp)
 ![Fila de transferências no celular](assets/shots/pt/lite-transfers.webp)
+
+## Por que não aparece como unidade de rede
+
+O Explorador de Arquivos do Windows e o Finder do Mac não se conectam a SFTP sozinhos, e o DogNAS não oferece o protocolo de pasta de rede do Windows (SMB). Por isso você precisa de um dos programas acima: abre, conecta e copia, em vez de procurar o servidor em "Rede".
+
+## Se não conectar
+
+1. **Mesmo Wi-Fi.** O computador e o servidor precisam estar na mesma rede, e o app do servidor precisa estar rodando.
+2. **Confira o endereço de novo.** Em casa, o roteador pode dar outro endereço ao celular depois de reiniciar; leia o host e a porta de novo na tela "como conectar seu PC ou iPhone" do servidor.
+3. **Rede de visitantes.** Alguns roteadores e repetidores isolam os aparelhos da rede de convidados. Coloque os dois na rede principal.
+4. **Erros de digitação.** Usuário e senha diferenciam maiúsculas de minúsculas; copie da tela do servidor.
+
+## Perguntas frequentes
+
+?? Dá para usar fora de casa?
+Não por este guia: ele cobre o Wi-Fi de casa, com o computador e o servidor na mesma rede.
+
+?? Qual programa escolher se só quero copiar alguns arquivos?
+FileZilla em qualquer sistema, WinSCP no Windows ou Cyberduck no Mac. Os três têm uso gratuito.
+
+?? O DogNAS enxerga as pastas do meu computador?
+Não. Você copia arquivos de e para o servidor a partir do programa; o servidor nunca navega pelo seu computador.
 
 ## Cuidados
 
