@@ -10,12 +10,12 @@ cover: assets/blog/free-phone-space/cover-es.webp
 cover_alt: Ilustración de un celular con una flecha sacando archivos junto a la pantalla del DogNAS Client Lite
 social_image: assets/blog/free-phone-space/social-es.jpg
 cta: client
-related: [google-storage-full, old-android-server, pc-phone-transfer, cloud-subscription-savings]
+related: [google-storage-full, old-android-server, pc-phone-transfer, cloud-subscription-savings, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-01
+updated: 2026-12-03
 ---
 "Almacenamiento casi lleno" aparece siempre en el peor momento: en una fiesta, en un viaje, justo cuando ibas a grabar un video. La buena noticia es que puedes recuperar bastante espacio en pocos minutos, y sacar del celular lo que más pesa sin perder nada.
 
@@ -60,3 +60,5 @@ DogNAS convierte un Android que te sobra (7.0 o más reciente) en un servidor de
 Limpia la caché, las apps y los duplicados, y luego envía fotos y videos a un lugar tuyo. Si todavía no tienes dónde guardarlos, [usa un Android viejo como servidor de archivos](/es/blog/convertir-android-viejo-en-servidor-de-archivos/) y deja tu celular liviano.
 
 Si el aviso de espacio lleno viene de Google, mira también [cómo sacar todo de Drive y de Fotos y guardarlo en casa](/es/blog/google-drive-fotos-lleno-guardar-en-casa/).
+
+Nuevo: [copia las fotos del celular a tu servidor automáticamente](/es/blog/copiar-fotos-del-celular-a-tu-servidor-automaticamente/) (DogNAS Client Pro, Android).

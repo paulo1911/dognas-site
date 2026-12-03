@@ -10,12 +10,12 @@ cover: assets/blog/old-android-server/cover-en.webp
 cover_alt: Illustration of a phone with Wi-Fi next to the DogNAS server screen
 social_image: assets/blog/old-android-server/social-en.jpg
 cta: server
-related: [google-storage-full, android-nas-server, home-nas, old-phone-ideas]
+related: [google-storage-full, android-nas-server, home-nas, old-phone-ideas, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-12
+updated: 2026-12-03
 ---
 Almost everyone has an old Android phone or tablet in a drawer. It still turns on, joins Wi-Fi and has plenty of storage. Instead of leaving it idle, you can turn it into a small file server for your home: a place to keep and reach photos, videos and documents over your network, with no cloud and no monthly fee.
 
@@ -23,6 +23,17 @@ This guide walks through the whole process with **DogNAS**, a free app that make
 
 ![An old Android, plugged in, running as a DogNAS server at home.](assets/photos/always-on.webp)
 ![A DogNAS server with an external hard drive in a USB dock, accessed from the phone.](assets/photos/usb-drive.webp)
+
+## What is a NAS, and what is it for?
+
+A **NAS** (network-attached storage) is a drive that lives on your home network, so phones and computers can store and fetch files without a cloud account. An old Android with DogNAS does that job: the device keeps the files and your other devices reach them over Wi-Fi.
+
+What people use it for at home:
+
+- Keep the family's photos and videos in one place at home, with no cloud subscription.
+- Move files between a PC and a phone over Wi-Fi, in both directions.
+- Free up space on a full phone, once you have checked that the files are on the server ([how to free up space on Android](/en/blog/how-to-free-up-space-on-android/)).
+- Copy your phone's photos to the server on a schedule ([automatic photo copy](/en/blog/copy-phone-photos-to-your-own-server-automatically/), DogNAS Client Pro, Android).
 
 ## What you need
 
@@ -40,6 +51,10 @@ This guide walks through the whole process with **DogNAS**, a free app that make
 5. **Use it every day.** Browse folders, upload photos and videos and download what you need over your home Wi-Fi.
 
 To reach it from a computer you don't need a special app: DogNAS speaks SFTP, so programs such as FileZilla, WinSCP, Cyberduck and OpenSSH's `sftp` work.
+
+## From a PC or Mac
+
+DogNAS is reached over SFTP, not as a Windows network folder (SMB). On Windows, macOS or Linux, use a free SFTP app: the connection details are in the server's "How to connect your PC or iPhone" card, and [this guide shows how to fill them in on FileZilla, WinSCP, Cyberduck and rclone](/en/blog/access-dognas-with-filezilla-winscp-cyberduck-rclone/).
 
 ## Follow everything, no hassle
 
@@ -65,6 +80,20 @@ Real screenshots of the app: the server running, the profile's QR Code and the f
 ![DogNAS files in Client Lite](assets/shots/en/lite-files.webp)
 ![Server monitor: clients and speed in real time](assets/shots/en/server-monitor.webp)
 ![Transfer queue on the phone](assets/shots/en/lite-transfers.webp)
+
+## Frequently asked questions
+
+?? Do I need a cloud account or the internet?
+No account. Your files travel over your home Wi-Fi between your own devices, with no cloud in between.
+
+?? Can I reach it from a computer?
+Yes, with an SFTP app such as FileZilla, WinSCP or Cyberduck. It does not show up as a Windows network drive.
+
+?? Is an old phone enough, or do I need a real NAS?
+For photos, documents and moving files at home, an old phone is enough. For RAID, many people streaming at once or containers, a real NAS is the better call: see [traditional NAS or Android server](/en/blog/traditional-nas-vs-android-server/).
+
+?? Does the server have to stay plugged in?
+It works best plugged in, and some makers stop background apps to save battery. If the server stops on its own, check the device's battery settings.
 
 ## Next step
 

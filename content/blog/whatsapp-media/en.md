@@ -11,11 +11,11 @@ cover: assets/blog/free-phone-space/cover-en.webp
 cover_alt: Illustration of a phone with an arrow taking files out, next to the DogNAS Client Lite screen
 social_image: assets/blog/free-phone-space/social-en.jpg
 cta: client
-related: [free-phone-space, old-android-server, pc-phone-transfer]
+related: [free-phone-space, old-android-server, pc-phone-transfer, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-11-01
-updated: 2026-11-02
+updated: 2026-12-03
 published: 2026-11-02
 ---
 **WhatsApp fills your phone because, by default, it downloads and keeps the photos, videos, voice notes and documents that pass through your groups on the device**, even the ones you never opened. The way out that keeps what matters is to copy that media to a place of your own, check it, and only then delete it from the phone. Your text conversations stay in the app.
@@ -72,7 +72,7 @@ You need a DogNAS server at home. An [old Android works as a file server](/en/bl
 
 - In WhatsApp, under Storage and data, set automatic download to Wi-Fi only, or turn it off for videos and documents.
 - Mute media download in big groups.
-- Repeat the copy now and then, for example monthly. Sending is manual today; an automatic copy is not part of DogNAS yet.
+- Repeat the copy now and then, for example monthly. Sending the WhatsApp folders is manual. DogNAS Client on Android (Pro) can [copy your photos and videos automatically](/en/blog/copy-phone-photos-to-your-own-server-automatically/), but we have not tested that automatic copy on WhatsApp's own media folders.
 
 ## Frequently asked questions
 

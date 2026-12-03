@@ -10,12 +10,12 @@ cover: assets/blog/cloud-subscription-savings/cover-pt.webp
 cover_alt: Ilustração de uma nuvem com uma moeda ao lado da tela do servidor DogNAS
 social_image: assets/blog/cloud-subscription-savings/social-pt.jpg
 cta: server
-related: [google-storage-full, old-android-server, home-nas, free-phone-space]
+related: [google-storage-full, old-android-server, home-nas, free-phone-space, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-03
 ---
 Você começou com o espaço grátis, encheu, e a nuvem sugeriu um plano "baratinho" por mês. Depois vieram o plano maior, o da família e outro serviço para o outro celular. Somadas, essas mensalidades pesam, e quase ninguém para para revisar. Este guia ajuda a pagar só pelo que faz sentido.
 
@@ -59,3 +59,5 @@ Seja justo com as duas opções. A nuvem é boa para acessar de qualquer lugar, 
 Faça a lista das suas assinaturas, limpe o que sobra e leve fotos e vídeos para um lugar seu. Para começar, veja [como transformar um Android antigo em servidor de arquivos](/blog/transformar-android-antigo-em-servidor-de-arquivos/).
 
 Se o aviso de espaço cheio vem do Google, veja também [como tirar tudo do Drive e do Fotos e guardar em casa](/pt/blog/google-drive-fotos-cheio-guardar-em-casa/).
+
+Novo: [copie as fotos do celular para o seu servidor automaticamente](/pt/blog/copiar-fotos-do-celular-para-o-seu-servidor-automaticamente/) (DogNAS Client Pro, Android).

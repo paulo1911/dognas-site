@@ -10,12 +10,12 @@ cover: assets/blog/old-android-server/cover-es.webp
 cover_alt: Ilustración de un celular con Wi-Fi junto a la pantalla del servidor DogNAS
 social_image: assets/blog/old-android-server/social-es.jpg
 cta: server
-related: [google-storage-full, android-nas-server, home-nas, old-phone-ideas]
+related: [google-storage-full, android-nas-server, home-nas, old-phone-ideas, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-12
+updated: 2026-12-03
 ---
 Casi todos tenemos un celular o una tablet Android guardado en un cajón. Todavía enciende, se conecta al Wi-Fi y tiene espacio de sobra. En lugar de dejarlo parado, puedes convertirlo en un pequeño servidor de archivos para tu casa: un lugar para guardar y acceder a fotos, videos y documentos por la red, sin nube y sin mensualidad.
 
@@ -23,6 +23,17 @@ Esta guía muestra el camino completo con **DogNAS**, una app gratuita que hace 
 
 ![Un Android viejo, conectado a la corriente, funcionando como servidor DogNAS en casa.](assets/photos/always-on.webp)
 ![Un servidor DogNAS con un disco duro externo en un dock USB, al que se accede desde el celular.](assets/photos/usb-drive.webp)
+
+## Qué es un NAS y para qué sirve
+
+Un **NAS** (almacenamiento conectado a la red) es un disco que vive en la red de tu casa, para que celulares y computadores guarden y busquen archivos sin una cuenta de nube. Un Android viejo con DogNAS cumple ese papel: el dispositivo guarda los archivos y tus otros dispositivos acceden por Wi-Fi.
+
+Para qué lo usa la gente en casa:
+
+- Guardar las fotos y videos de la familia en un solo lugar, sin cuota de nube.
+- Pasar archivos entre el PC y el celular por Wi-Fi, en los dos sentidos.
+- Liberar espacio en un celular lleno, después de comprobar que los archivos están en el servidor ([cómo liberar espacio en el celular Android](/es/blog/como-liberar-espacio-en-el-celular-android/)).
+- Copiar las fotos del celular al servidor cada cierto tiempo ([copia automática de fotos](/es/blog/copiar-fotos-del-celular-a-tu-servidor-automaticamente/), DogNAS Client Pro, Android).
 
 ## Qué necesitas
 
@@ -40,6 +51,10 @@ Esta guía muestra el camino completo con **DogNAS**, una app gratuita que hace 
 5. **Úsalo día a día.** Navega por las carpetas, sube fotos y videos y descarga lo que necesites por el Wi-Fi de casa.
 
 Para acceder desde la computadora no necesitas una app especial: DogNAS habla SFTP, así que programas como FileZilla, WinSCP, Cyberduck y el `sftp` de OpenSSH funcionan.
+
+## Desde un PC o Mac
+
+A DogNAS se accede por SFTP, no como carpeta de red de Windows (SMB). En Windows, macOS o Linux usa una app SFTP gratuita: los datos de conexión están en la tarjeta "Cómo conectar tu PC o iPhone" del servidor, y [esta guía muestra cómo rellenarlos en FileZilla, WinSCP, Cyberduck y rclone](/es/blog/acceder-a-dognas-con-filezilla-winscp-cyberduck-rclone/).
 
 ## Sigue todo sin complicaciones
 
@@ -65,6 +80,20 @@ Capturas de pantalla reales de la app: el servidor encendido, el código QR del 
 ![Archivos de DogNAS en Client Lite](assets/shots/es/lite-files.webp)
 ![Monitor del servidor: clientes y velocidad en tiempo real](assets/shots/es/server-monitor.webp)
 ![Cola de transferencias en el celular](assets/shots/es/lite-transfers.webp)
+
+## Preguntas frecuentes
+
+?? ¿Necesito una cuenta de nube o internet?
+No necesitas cuenta. Tus archivos viajan por el Wi-Fi de tu casa entre tus propios dispositivos, sin nube de por medio.
+
+?? ¿Puedo acceder desde un computador?
+Sí, con una app SFTP como FileZilla, WinSCP o Cyberduck. No aparece como unidad de red de Windows.
+
+?? ¿Basta un celular viejo o necesito un NAS de verdad?
+Para fotos, documentos y pasar archivos en casa, un celular viejo basta. Para RAID, mucha gente viendo contenido a la vez o contenedores, un NAS de verdad es mejor opción: mira [NAS tradicional o servidor Android](/es/blog/nas-tradicional-o-servidor-android/).
+
+?? ¿El servidor tiene que estar enchufado?
+Funciona mejor enchufado, y algunos fabricantes cierran las apps en segundo plano para ahorrar batería. Si el servidor se detiene solo, revisa los ajustes de batería del dispositivo.
 
 ## Próximo paso
 

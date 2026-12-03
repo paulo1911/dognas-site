@@ -10,13 +10,13 @@ cover: assets/blog/google-storage-full/cover-pt.webp
 cover_alt: Celular com o servidor DogNAS ligado por cabo, ao lado de um HD em uma caixa de apoio, sobre uma mesa
 social_image: assets/blog/google-storage-full/social-pt.jpg
 cta: server
-related: [google-storage-full, cloud-subscription-savings, android-nas-server, free-phone-space, pc-phone-transfer]
+related: [google-storage-full, cloud-subscription-savings, android-nas-server, free-phone-space, pc-phone-transfer, photo-auto-copy]
 status: published
 translation_review: reviewed
 reviewed_by: Paulo Leite
 created: 2026-11-27
 published: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-03
 ---
 As fotos da maioria das pessoas vivem em dois lugares: o celular e um aplicativo que sincroniza com a nuvem. Parece seguro, mas é menos do que parece. Se o celular for perdido e a conta for bloqueada, ou se a sincronização parar sem avisar, não sobra nada para onde voltar.
 
@@ -88,7 +88,7 @@ Não. Um servidor em casa mais uma cópia fora de casa já cumpre a regra. Um se
 Pode, um Android 7.0 ou mais novo, na tomada e no seu Wi-Fi. O [guia de servidor NAS no Android](/pt/blog/servidor-nas-android-guia-completo/) mostra o que funciona e onde para.
 
 ?? O DogNAS faz backup automático das minhas fotos?
-Hoje não. O envio é manual, pelo Client ou pelo computador. Uma opção automática é algo em que estamos trabalhando, mas só contamos com ela quando estiver na loja.
+No Android, em parte: o DogNAS Client 1.2.0 (Pro) copia fotos e vídeos para o seu servidor de tempos em tempos. Ele só acrescenta arquivos e nunca apaga, e sozinho não é um backup completo, então a regra 3-2-1 continua valendo. Veja [como configurar](/pt/blog/copiar-fotos-do-celular-para-o-seu-servidor-automaticamente/). No iPhone, o envio é manual.
 
 ## Por onde começar
 

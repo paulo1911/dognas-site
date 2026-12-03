@@ -10,12 +10,12 @@ cover: assets/blog/free-phone-space/cover-en.webp
 cover_alt: Illustration of a phone with an arrow moving files out next to the DogNAS Client Lite screen
 social_image: assets/blog/free-phone-space/social-en.jpg
 cta: client
-related: [google-storage-full, old-android-server, pc-phone-transfer, cloud-subscription-savings]
+related: [google-storage-full, old-android-server, pc-phone-transfer, cloud-subscription-savings, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-01
+updated: 2026-12-03
 ---
 "Storage almost full" always shows up at the wrong time: at a party, on a trip, just as you were about to record a video. The good news is that you can recover a lot of space in a few minutes, and move the heaviest stuff off the phone without losing anything.
 
@@ -60,3 +60,5 @@ DogNAS turns a spare Android (7.0 or newer) into a file server for your home. On
 Clear the cache, the apps and the duplicates, then send photos and videos to a place of your own. If you don't have one yet, [use an old Android as a file server](/en/blog/turn-old-android-into-file-server/) and keep your phone light.
 
 If the full-storage warning comes from Google, also see [how to move everything out of Drive and Photos and keep it at home](/blog/google-drive-photos-full-store-files-at-home/).
+
+New: [copy your phone's photos to your own server automatically](/en/blog/copy-phone-photos-to-your-own-server-automatically/) (DogNAS Client Pro, Android).

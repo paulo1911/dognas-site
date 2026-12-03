@@ -10,12 +10,12 @@ cover: assets/blog/cloud-subscription-savings/cover-en.webp
 cover_alt: Illustration of a cloud with a coin next to the DogNAS server screen
 social_image: assets/blog/cloud-subscription-savings/social-en.jpg
 cta: server
-related: [google-storage-full, old-android-server, home-nas, free-phone-space]
+related: [google-storage-full, old-android-server, home-nas, free-phone-space, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-10-28
+updated: 2026-12-03
 ---
 You started with the free space, filled it, and the cloud offered a "cheap" monthly plan. Then came the bigger plan, the family plan and another service for the other phone. Added up, those fees weigh, and almost nobody stops to review them. This guide helps you pay only for what makes sense.
 
@@ -59,3 +59,5 @@ Be fair to both options. The cloud is good for reaching files from anywhere, sha
 Make a list of your subscriptions, clean out what is left over and move photos and videos to a place of your own. To start, see [how to turn an old Android into a file server](/en/blog/turn-old-android-into-file-server/).
 
 If the full-storage warning comes from Google, also see [how to move everything out of Drive and Photos and keep it at home](/blog/google-drive-photos-full-store-files-at-home/).
+
+New: [copy your phone's photos to your own server automatically](/en/blog/copy-phone-photos-to-your-own-server-automatically/) (DogNAS Client Pro, Android).
