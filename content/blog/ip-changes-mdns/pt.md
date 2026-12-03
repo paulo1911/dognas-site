@@ -12,8 +12,9 @@ cover_alt: Ilustração de uma casa com uma caixa de armazenamento ao lado da te
 social_image: assets/blog/ip-changes-mdns/social-pt.jpg
 cta: server
 related: [sftp-clients, sftp-vs-smb, old-android-server]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
 published: 2026-12-03
 updated: 2026-12-03

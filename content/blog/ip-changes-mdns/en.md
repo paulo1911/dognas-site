@@ -12,8 +12,9 @@ cover_alt: Illustration of a house with a storage box next to the DogNAS server 
 social_image: assets/blog/ip-changes-mdns/social-en.jpg
 cta: server
 related: [sftp-clients, sftp-vs-smb, old-android-server]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
 published: 2026-12-03
 updated: 2026-12-03
