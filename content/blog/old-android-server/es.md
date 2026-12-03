@@ -5,7 +5,7 @@ summary: Ese celular o tablet guardado en un cajón puede almacenar las fotos, l
 meta_title: Convierte un Android viejo en servidor NAS | DogNAS
 meta_description: Guía paso a paso para usar un celular o tablet Android viejo como servidor NAS en el Wi-Fi de casa, sin nube y sin mensualidad, con DogNAS.
 pillar: reuse
-tags: [android viejo, servidor de archivos, nas casero, sftp, servidor nas, android nas]
+tags: [android viejo, servidor de archivos, nas doméstico, nas casero, sftp, servidor nas, android nas]
 cover: assets/blog/old-android-server/cover-es.webp
 cover_alt: Ilustración de un celular con Wi-Fi junto a la pantalla del servidor DogNAS
 social_image: assets/blog/old-android-server/social-es.jpg
@@ -99,6 +99,6 @@ Funciona mejor enchufado, y algunos fabricantes cierran las apps en segundo plan
 
 Saca el Android viejo, instala el servidor y conecta tu celular. En pocos minutos, ese cajón se convierte en el almacenamiento de la casa.
 
-Sigue leyendo: [servidor NAS en Android: guía completa](/blog/servidor-nas-android-guia-completa/), [NAS casero sin comprar un NAS](/blog/nas-casero-sin-comprar-un-nas/), [NAS tradicional o servidor Android](/blog/nas-tradicional-o-servidor-android/), [TV box Android como NAS casero](/blog/tv-box-android-como-servidor-de-archivos/).
+Sigue leyendo: [servidor NAS en Android: guía completa](/blog/servidor-nas-android-guia-completa/), [NAS doméstico sin comprar un NAS](/blog/nas-casero-sin-comprar-un-nas/), [NAS tradicional o servidor Android](/blog/nas-tradicional-o-servidor-android/), [TV box Android como NAS doméstico](/blog/tv-box-android-como-servidor-de-archivos/).
 
 El acceso a DogNAS es por SFTP, no por carpeta de red de Windows (SMB): mira [qué es SFTP](/blog/que-es-sftp-acceder-servidor-android/).

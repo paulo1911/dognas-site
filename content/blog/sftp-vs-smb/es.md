@@ -1,11 +1,11 @@
 ---
 slug: sftp-smb-nfs-webdav-que-protocolo-nas-casero
-title: SFTP, SMB, NFS o WebDAV: qué protocolo usar en un NAS casero
-summary: Las cuatro formas en que un NAS casero comparte archivos, en palabras simples: para qué sirve cada una, dónde falla y qué usa DogNAS.
-meta_title: SFTP, SMB, NFS o WebDAV en un NAS casero | DogNAS
-meta_description: ¿SFTP, SMB, NFS o WebDAV para un NAS casero? Comparación corta de lo que hace cada protocolo, dónde encaja y cuál usa DogNAS.
+title: SFTP, SMB, NFS o WebDAV: qué protocolo usar en un NAS doméstico
+summary: Las cuatro formas en que un NAS doméstico comparte archivos, en palabras simples: para qué sirve cada una, dónde falla y qué usa DogNAS.
+meta_title: SFTP, SMB, NFS o WebDAV en un NAS doméstico | DogNAS
+meta_description: ¿SFTP, SMB, NFS o WebDAV para un NAS doméstico? Comparación corta de lo que hace cada protocolo, dónde encaja y cuál usa DogNAS.
 pillar: sftp
-tags: [sftp, smb, nfs, webdav, protocolos de nas, nas casero, home lab]
+tags: [sftp, smb, nfs, webdav, protocolos de nas, nas doméstico, nas casero, home lab]
 cover: assets/blog/sftp-vs-smb/cover-es.webp
 cover_alt: Ilustración de una caja de NAS frente a un celular junto a la pantalla del servidor DogNAS
 social_image: assets/blog/sftp-vs-smb/social-es.jpg
@@ -82,4 +82,4 @@ Por sí mismo no, pero las versiones antiguas tuvieron problemas conocidos y est
 ?? ¿Un protocolo de NAS es una copia de seguridad?
 No. El protocolo solo decide cómo viajan los archivos. Guarda una copia independiente de lo que importa.
 
-Siguiente paso: [convierte un Android viejo en un servidor de archivos](/es/blog/convertir-android-viejo-en-servidor-de-archivos/) o mira [un NAS casero sin comprar un NAS](/es/blog/nas-casero-sin-comprar-un-nas/).
+Siguiente paso: [convierte un Android viejo en un servidor de archivos](/es/blog/convertir-android-viejo-en-servidor-de-archivos/) o mira [un NAS doméstico sin comprar un NAS](/es/blog/nas-casero-sin-comprar-un-nas/).

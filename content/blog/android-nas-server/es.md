@@ -3,9 +3,9 @@ slug: servidor-nas-android-guia-completa
 title: "Servidor NAS en Android: guía completa para tener un NAS en casa con un móvil"
 summary: Qué es un servidor NAS en Android, qué necesitas, cómo funciona, qué velocidad tiene de verdad y dónde se queda corto. El mapa de todas las demás guías del sitio.
 meta_title: Servidor NAS en Android: guía completa | DogNAS
-meta_description: Qué es un servidor NAS en Android, qué necesitas, velocidades reales, seguridad y límites. Guía completa para un NAS casero en un móvil, tableta o TV box.
+meta_description: Qué es un servidor NAS en Android, qué necesitas, velocidades reales, seguridad y límites. Guía completa para un NAS doméstico en un móvil, tableta o TV box.
 pillar: reuse
-tags: [servidor nas, android nas, nas casero, servidor de archivos, sftp, android viejo, tv box]
+tags: [servidor nas, android nas, nas doméstico, nas casero, servidor de archivos, sftp, android viejo, tv box]
 cta: server
 related: [old-android-server, home-nas, nas-vs-android, tv-box-server]
 cover: assets/blog/android-nas-server/cover-es.webp
@@ -43,7 +43,7 @@ Es un **servidor de archivos**, no un mini centro de datos. No hay contenedores,
 | Servicios extra | Solo servidor de archivos | A menudo apps, contenedores y servidores multimedia |
 | Energía | Un cargador, como cualquier móvil | Una fuente de alimentación dedicada |
 
-Si aún dudas entre los dos, lee [NAS tradicional o servidor Android](/es/blog/nas-tradicional-o-servidor-android/) y [NAS casero sin comprar un NAS](/es/blog/nas-casero-sin-comprar-un-nas/).
+Si aún dudas entre los dos, lee [NAS tradicional o servidor Android](/es/blog/nas-tradicional-o-servidor-android/) y [NAS doméstico sin comprar un NAS](/es/blog/nas-casero-sin-comprar-un-nas/).
 
 ## Qué necesitas
 
@@ -53,7 +53,7 @@ Si aún dudas entre los dos, lee [NAS tradicional o servidor Android](/es/blog/n
 - **Un cargador.** El servidor funciona mejor enchufado y lejos del sol directo.
 - **Un móvil desde el que usarlo.** DogNAS Client está en Google Play para Android; la versión para iPhone aún no ha salido.
 
-¿Móvil, tableta o TV box? El móvil es la opción más común. La tableta ofrece una pantalla que muestra el panel del servidor de un vistazo: mira [tableta vieja como almacenamiento del hogar](/es/blog/tablet-viejo-como-almacenamiento-del-hogar/). La TV box está encendida todo el día y tiene puertos USB: mira [TV box Android como NAS casero](/es/blog/tv-box-android-como-servidor-de-archivos/), escrita a partir de una prueba en una caja real.
+¿Móvil, tableta o TV box? El móvil es la opción más común. La tableta ofrece una pantalla que muestra el panel del servidor de un vistazo: mira [tableta vieja como almacenamiento del hogar](/es/blog/tablet-viejo-como-almacenamiento-del-hogar/). La TV box está encendida todo el día y tiene puertos USB: mira [TV box Android como NAS doméstico](/es/blog/tv-box-android-como-servidor-de-archivos/), escrita a partir de una prueba en una caja real.
 
 ## Cómo funciona
 
