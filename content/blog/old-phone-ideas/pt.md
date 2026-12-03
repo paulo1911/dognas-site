@@ -95,7 +95,7 @@ Com um app de digitalização, o celular vira um scanner portátil para recibos,
 
 ## Como escolher
 
-Escolha o que continua útil sem você precisar vigiar. Uma câmera, um painel e um relógio pedem energia e ocupam espaço. Um servidor de arquivos funciona quieto numa gaveta ou numa estante e resolve um problema real: onde guardar as fotos, vídeos e documentos da casa sem pagar mensalidade. Para ver se combina com a sua casa, leia [um NAS caseiro sem comprar um NAS](/blog/nas-caseiro-sem-comprar-nas/) e [NAS tradicional ou servidor Android](/blog/nas-tradicional-ou-servidor-android/).
+Escolha o que continua útil sem você precisar vigiar. Uma câmera, um painel e um relógio pedem energia e ocupam espaço. Um servidor de arquivos funciona quieto numa gaveta ou numa estante e resolve um problema real: onde guardar as fotos, vídeos e documentos da casa sem pagar mensalidade. Para ver se combina com a sua casa, leia [um NAS doméstico sem comprar um NAS](/blog/nas-caseiro-sem-comprar-nas/) e [NAS tradicional ou servidor Android](/blog/nas-tradicional-ou-servidor-android/).
 
 Se o aparelho tem Android 7.0 ou mais novo, instale o DogNAS e comece grátis. O plano Grátis gerencia até 64 GB; se precisar de mais espaço, conecte um cartão SD ou um HD USB.
 

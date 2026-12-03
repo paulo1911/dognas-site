@@ -1,11 +1,11 @@
 ---
 slug: ip-do-servidor-caseiro-muda-android-mdns
-title: Servidor caseiro no Android: por que o IP muda e como resolver
-summary: Por que um celular que roda um servidor caseiro ganha outro endereço, e três saídas: reserva no roteador, IP fixo no celular ou descoberta por nome (mDNS).
-meta_title: IP do servidor caseiro muda: reserva DHCP e mDNS | DogNAS
-meta_description: Seu servidor caseiro parou de conectar depois de reiniciar o roteador? Por que o IP muda e como reserva DHCP, IP fixo ou mDNS resolvem no Android.
+title: Servidor doméstico no Android: por que o IP muda e como resolver
+summary: Por que um celular que roda um servidor doméstico ganha outro endereço, e três saídas: reserva no roteador, IP fixo no celular ou descoberta por nome (mDNS).
+meta_title: IP do servidor doméstico muda: reserva DHCP e mDNS | DogNAS
+meta_description: Seu servidor doméstico parou de conectar depois de reiniciar o roteador? Por que o IP muda e como reserva DHCP, IP fixo ou mDNS resolvem no Android.
 pillar: sftp
-tags: [dhcp, ip fixo, mdns, servidor caseiro, servidor android, home lab]
+tags: [dhcp, ip fixo, mdns, servidor doméstico, servidor android, home lab]
 tested: Servidor DogNAS 1.1.12 num EASYTECH E13 (Android 7.0) × DogNAS Client 1.2.0 num Samsung Galaxy A01 Core (Android 10) · 2026-12-03
 cover: assets/blog/ip-changes-mdns/cover-pt.webp
 cover_alt: Ilustração de uma casa com uma caixa de armazenamento ao lado da tela do servidor DogNAS
@@ -19,7 +19,7 @@ created: 2026-12-03
 published: 2026-12-03
 updated: 2026-12-03
 ---
-Você montou um servidor caseiro num Android antigo, tudo funcionava e, alguns dias depois, o computador não o encontra mais. Nada quebrou: o endereço do celular na sua rede mudou. Esta página explica por que isso acontece e as três formas de lidar com isso, incluindo o que testamos com o DogNAS.
+Você montou um servidor doméstico num Android antigo, tudo funcionava e, alguns dias depois, o computador não o encontra mais. Nada quebrou: o endereço do celular na sua rede mudou. Esta página explica por que isso acontece e as três formas de lidar com isso, incluindo o que testamos com o DogNAS.
 
 > [!takeaways]
 > - O roteador distribui os endereços (DHCP) e pode dar outro ao celular depois de um reinício ou de uma ausência longa.

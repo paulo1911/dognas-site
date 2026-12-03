@@ -179,11 +179,11 @@ def blog_faq_link(L, base, i):
     return f' <a class="faq-guide" data-ev="blog_home_context_click" data-loc="home_faq_{a["group"]}" href="{base}{article_path(a)}">{BLOG_HOME[L]["guide"]} {html.escape(a["title"])}</a>' if a else ''
 NAS_SEC = {
  'pt': dict(k='O que é um NAS', h='Um servidor NAS no seu Android', p='NAS quer dizer armazenamento em rede: um aparelho que guarda os arquivos e que os outros aparelhos da casa acessam pelo Wi-Fi. O DogNAS faz do seu Android antigo esse servidor NAS, sem nuvem e sem comprar equipamento.',
-   pts=['No celular, use o app DogNAS Client (ou o Client Lite) para ver, enviar e baixar arquivos.', 'No PC e no Mac, use qualquer app de SFTP, como FileZilla ou WinSCP.', 'O acesso é por SFTP, cifrado: o DogNAS não cria uma pasta de rede do Windows.'], guides='Guias sobre NAS caseiro:'),
+   pts=['No celular, use o app DogNAS Client (ou o Client Lite) para ver, enviar e baixar arquivos.', 'No PC e no Mac, use qualquer app de SFTP, como FileZilla ou WinSCP.', 'O acesso é por SFTP, cifrado: o DogNAS não cria uma pasta de rede do Windows.'], guides='Guias sobre NAS doméstico:'),
  'en': dict(k='What is a NAS', h='A NAS server on your Android', p='NAS means network-attached storage: a device that keeps the files and that the other devices at home reach over Wi-Fi. DogNAS turns your old Android into that NAS server, with no cloud and no hardware to buy.',
    pts=['On your phone, use the DogNAS Client (or Client Lite) app to browse, upload and download files.', 'On a PC or Mac, use any SFTP app, such as FileZilla or WinSCP.', 'Access is over encrypted SFTP: DogNAS does not create a Windows network folder.'], guides='Guides on a home NAS:'),
  'es': dict(k='Qué es un NAS', h='Un servidor NAS en tu Android', p='NAS significa almacenamiento en red: un dispositivo que guarda los archivos y al que los demás dispositivos de casa acceden por Wi-Fi. DogNAS convierte tu Android antiguo en ese servidor NAS, sin nube y sin comprar equipo.',
-   pts=['En el móvil, usa la app DogNAS Client (o Client Lite) para ver, subir y descargar archivos.', 'En PC y Mac, usa cualquier app de SFTP, como FileZilla o WinSCP.', 'El acceso es por SFTP cifrado: DogNAS no crea una carpeta de red de Windows.'], guides='Guías sobre NAS casero:'),
+   pts=['En el móvil, usa la app DogNAS Client (o Client Lite) para ver, subir y descargar archivos.', 'En PC y Mac, usa cualquier app de SFTP, como FileZilla o WinSCP.', 'El acceso es por SFTP cifrado: DogNAS no crea una carpeta de red de Windows.'], guides='Guías sobre NAS doméstico:'),
 }
 def nas_section(L, base):
     n, arts = NAS_SEC[L], blog_articles(L)

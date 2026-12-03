@@ -1,11 +1,11 @@
 ---
 slug: nas-caseiro-sem-comprar-nas
-title: NAS caseiro sem comprar um NAS: use o Android que você já tem
+title: NAS doméstico sem comprar um NAS: use o Android que você já tem
 summary: Para guardar fotos, vídeos e documentos da família em casa, nem sempre é preciso comprar um NAS. Veja quando um Android antigo resolve e quando não.
-meta_title: NAS caseiro sem comprar um NAS: use um Android | DogNAS
+meta_title: NAS doméstico sem comprar um NAS: use um Android | DogNAS
 meta_description: Monte um servidor NAS no Android antigo, sem comprar equipamento e sem mensalidade. Veja o que ele faz bem, os limites e quando vale comprar um NAS.
 pillar: compare
-tags: [nas caseiro, android antigo, servidor de arquivos, armazenamento, servidor nas, android nas]
+tags: [nas doméstico, nas caseiro, android antigo, servidor de arquivos, armazenamento, servidor nas, android nas]
 cover: assets/blog/home-nas/cover-pt.webp
 cover_alt: Ilustração de uma casa com uma caixa de armazenamento ao lado da tela do DogNAS Client Lite
 social_image: assets/blog/home-nas/social-pt.jpg
@@ -32,7 +32,7 @@ Na prática, a maioria das pessoas usa um NAS para quatro coisas:
 
 Para essas tarefas, um servidor de arquivos simples já basta. Você não precisa de RAID, de containers nem de um equipamento dedicado.
 
-## Três jeitos de ter um NAS caseiro
+## Três jeitos de ter um NAS doméstico
 
 - **Comprar um NAS pronto.** É o mais completo: vários discos, mais recursos e suporte do fabricante. Também é o mais caro e o que mais exige configuração.
 - **Montar com um computador velho ou uma placa como o Raspberry Pi.** Dá mais controle, mas exige instalar e manter um sistema.
@@ -63,6 +63,6 @@ Se a sua casa tem muita gente transmitindo vídeo ao mesmo tempo, precisa de red
 
 Para a maioria das casas, que só quer fotos, vídeos e documentos num lugar seguro, o Android que já está na gaveta resolve, sem custo extra de equipamento.
 
-Pegue o aparelho, instale o servidor e conecte o seu celular. Em poucos minutos, você tem um NAS caseiro.
+Pegue o aparelho, instale o servidor e conecte o seu celular. Em poucos minutos, você tem um NAS doméstico.
 
-Continue lendo: [servidor NAS no Android: guia completo](/blog/servidor-nas-android-guia-completo/), [transformar um Android antigo em servidor de arquivos](/blog/transformar-android-antigo-em-servidor-de-arquivos/), [NAS tradicional ou servidor Android](/blog/nas-tradicional-ou-servidor-android/), [TV box Android como NAS caseiro](/blog/tv-box-android-como-servidor-de-arquivos/).
+Continue lendo: [servidor NAS no Android: guia completo](/blog/servidor-nas-android-guia-completo/), [transformar um Android antigo em servidor de arquivos](/blog/transformar-android-antigo-em-servidor-de-arquivos/), [NAS tradicional ou servidor Android](/blog/nas-tradicional-ou-servidor-android/), [TV box Android como NAS doméstico](/blog/tv-box-android-como-servidor-de-arquivos/).

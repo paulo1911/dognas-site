@@ -74,6 +74,6 @@ No. El RAID mantiene los datos disponibles si falla un disco; no protege contra 
 
 Mucha gente empieza con el Android que ya tiene y, si la necesidad crece, pasa a un NAS. DogNAS habla SFTP, un protocolo que entienden muchos equipos y programas, así que no quedas atado.
 
-Para ver cómo armar el tuyo, lee [un NAS casero sin comprar un NAS](/es/blog/nas-casero-sin-comprar-un-nas/) o el paso a paso de [cómo convertir un Android viejo en un servidor de archivos](/es/blog/convertir-android-viejo-en-servidor-de-archivos/).
+Para ver cómo armar el tuyo, lee [un NAS doméstico sin comprar un NAS](/es/blog/nas-casero-sin-comprar-un-nas/) o el paso a paso de [cómo convertir un Android viejo en un servidor de archivos](/es/blog/convertir-android-viejo-en-servidor-de-archivos/).
 
-Sigue leyendo: [servidor NAS en Android: guía completa](/blog/servidor-nas-android-guia-completa/), [convertir un Android viejo en servidor de archivos](/blog/convertir-android-viejo-en-servidor-de-archivos/), [NAS casero sin comprar un NAS](/blog/nas-casero-sin-comprar-un-nas/), [TV box Android como NAS casero](/blog/tv-box-android-como-servidor-de-archivos/).
+Sigue leyendo: [servidor NAS en Android: guía completa](/blog/servidor-nas-android-guia-completa/), [convertir un Android viejo en servidor de archivos](/blog/convertir-android-viejo-en-servidor-de-archivos/), [NAS doméstico sin comprar un NAS](/blog/nas-casero-sin-comprar-un-nas/), [TV box Android como NAS doméstico](/blog/tv-box-android-como-servidor-de-archivos/).

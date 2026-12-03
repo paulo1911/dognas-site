@@ -1,11 +1,11 @@
 ---
 slug: ip-del-servidor-casero-cambia-android-mdns
-title: Servidor casero en Android: por qué cambia la IP y cómo resolverlo
-summary: Por qué un celular que ejecuta un servidor casero recibe otra dirección, y tres salidas: reserva en el router, IP fija en el celular o descubrimiento por nombre (mDNS).
-meta_title: La IP del servidor casero cambia: reserva DHCP y mDNS | DogNAS
-meta_description: ¿Tu servidor casero dejó de conectar tras reiniciar el router? Por qué cambia la IP y cómo la reserva DHCP, la IP fija o mDNS lo resuelven en Android.
+title: Servidor doméstico en Android: por qué cambia la IP y cómo resolverlo
+summary: Por qué un celular que ejecuta un servidor doméstico recibe otra dirección, y tres salidas: reserva en el router, IP fija en el celular o descubrimiento por nombre (mDNS).
+meta_title: La IP del servidor doméstico cambia: reserva DHCP y mDNS | DogNAS
+meta_description: ¿Tu servidor doméstico dejó de conectar tras reiniciar el router? Por qué cambia la IP y cómo la reserva DHCP, la IP fija o mDNS lo resuelven en Android.
 pillar: sftp
-tags: [dhcp, ip fija, mdns, servidor casero, servidor android, home lab]
+tags: [dhcp, ip fija, mdns, servidor doméstico, servidor android, home lab]
 tested: Servidor DogNAS 1.1.12 en un EASYTECH E13 (Android 7.0) × DogNAS Client 1.2.0 en un Samsung Galaxy A01 Core (Android 10) · 2026-12-03
 cover: assets/blog/ip-changes-mdns/cover-es.webp
 cover_alt: Ilustración de una casa con una caja de almacenamiento junto a la pantalla del servidor DogNAS
@@ -19,7 +19,7 @@ created: 2026-12-03
 published: 2026-12-03
 updated: 2026-12-03
 ---
-Armaste un servidor casero en un Android viejo, todo funcionaba y, unos días después, el computador ya no lo encuentra. No se rompió nada: cambió la dirección del celular en tu red. Esta página explica por qué ocurre y las tres formas de lidiar con ello, incluido lo que probamos con DogNAS.
+Armaste un servidor doméstico en un Android viejo, todo funcionaba y, unos días después, el computador ya no lo encuentra. No se rompió nada: cambió la dirección del celular en tu red. Esta página explica por qué ocurre y las tres formas de lidiar con ello, incluido lo que probamos con DogNAS.
 
 > [!takeaways]
 > - El router reparte las direcciones (DHCP) y puede dar otra al celular tras un reinicio o una ausencia larga.
