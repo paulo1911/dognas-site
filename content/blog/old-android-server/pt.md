@@ -17,6 +17,13 @@ created: 2026-10-28
 published: 2026-10-28
 updated: 2026-12-03
 ---
+**Sim, um celular Android antigo pode ser um servidor doméstico para os seus arquivos.** Ele guarda fotos, vídeos e documentos e entrega aos seus outros aparelhos pelo Wi-Fi, sem nuvem. Não é um NAS completo: não tem RAID, não vira unidade de rede do Windows e nunca deve ser a sua única cópia.
+
+> [!takeaways]
+> - **Faz:** guardar e servir arquivos em casa, parear com celulares por QR Code e PIN e ser acessado do PC por um app de SFTP.
+> - **Não faz:** juntar discos, funcionar como unidade SMB/NFS/WebDAV ou funcionar fora do seu Wi-Fi de casa.
+> - **Precisa de:** Android 7.0 ou mais novo, um carregador e o seu Wi-Fi de casa.
+
 Quase todo mundo tem um celular ou tablet Android guardado na gaveta. Ele ainda liga, conecta no Wi-Fi e tem espaço de sobra. Em vez de deixá-lo parado, você pode transformá-lo em um pequeno servidor de arquivos para a sua casa: um lugar para guardar e acessar fotos, vídeos e documentos pela rede, sem nuvem e sem mensalidade.
 
 Este guia mostra o caminho completo com o **DogNAS**, um app gratuito que faz o aparelho funcionar como servidor de arquivos na rede Wi-Fi local.
@@ -82,6 +89,12 @@ Capturas de tela reais do app: o servidor ligado, o QR Code do perfil e os arqui
 ![Fila de transferências no celular](assets/shots/pt/lite-transfers.webp)
 
 ## Perguntas frequentes
+
+?? Um celular Android antigo pode ser um servidor doméstico?
+Pode, para arquivos: fotos, vídeos e documentos guardados em casa e acessados pelo Wi-Fi. Para RAID, unidade de rede do Windows ou muita gente assistindo ao mesmo tempo, um NAS de verdade é a ferramenta melhor.
+
+?? O que um servidor Android antigo não faz?
+Não junta discos, não fala SMB, NFS nem WebDAV e não funciona fora do seu Wi-Fi de casa. Também não é backup: mantenha uma cópia independente do que importa.
 
 ?? Preciso de conta na nuvem ou de internet?
 Não precisa de conta. Os arquivos viajam pelo Wi-Fi da sua casa entre os seus aparelhos, sem nuvem no meio.

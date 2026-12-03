@@ -17,6 +17,13 @@ created: 2026-10-28
 published: 2026-10-28
 updated: 2026-12-03
 ---
+**Yes, an old Android phone can be a home server for your files.** It keeps photos, videos and documents and hands them to your other devices over Wi-Fi, with no cloud. It is not a full NAS: no RAID, no Windows network drive, and it should never be your only copy.
+
+> [!takeaways]
+> - **It can:** keep and serve files at home, pair with phones by QR Code and PIN, and be reached from a PC with an SFTP app.
+> - **It cannot:** combine disks, act as an SMB/NFS/WebDAV drive, or work away from your home Wi-Fi.
+> - **It needs:** Android 7.0 or newer, a charger and your home Wi-Fi.
+
 Almost everyone has an old Android phone or tablet in a drawer. It still turns on, joins Wi-Fi and has plenty of storage. Instead of leaving it idle, you can turn it into a small file server for your home: a place to keep and reach photos, videos and documents over your network, with no cloud and no monthly fee.
 
 This guide walks through the whole process with **DogNAS**, a free app that makes the device work as a file server on your local Wi-Fi network.
@@ -82,6 +89,12 @@ Real screenshots of the app: the server running, the profile's QR Code and the f
 ![Transfer queue on the phone](assets/shots/en/lite-transfers.webp)
 
 ## Frequently asked questions
+
+?? Can an old Android phone be a home server?
+Yes, for files: photos, videos and documents kept at home and reached over Wi-Fi. For RAID, a Windows network drive or many people streaming at once, a real NAS is the better tool.
+
+?? What can an old Android server not do?
+It does not combine disks, does not speak SMB, NFS or WebDAV, and does not work outside your home Wi-Fi. It is also not a backup: keep an independent copy of what matters.
 
 ?? Do I need a cloud account or the internet?
 No account. Your files travel over your home Wi-Fi between your own devices, with no cloud in between.

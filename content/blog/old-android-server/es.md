@@ -17,6 +17,13 @@ created: 2026-10-28
 published: 2026-10-28
 updated: 2026-12-03
 ---
+**Sí, un celular Android viejo puede ser un servidor doméstico para tus archivos.** Guarda fotos, videos y documentos y los entrega a tus otros dispositivos por Wi-Fi, sin nube. No es un NAS completo: no tiene RAID, no se vuelve una unidad de red de Windows y nunca debe ser tu única copia.
+
+> [!takeaways]
+> - **Hace:** guardar y servir archivos en casa, emparejarse con celulares por código QR y PIN y accederse desde una PC con una app de SFTP.
+> - **No hace:** juntar discos, funcionar como unidad SMB/NFS/WebDAV ni funcionar fuera de tu Wi-Fi de casa.
+> - **Necesita:** Android 7.0 o más nuevo, un cargador y tu Wi-Fi de casa.
+
 Casi todos tenemos un celular o una tablet Android guardado en un cajón. Todavía enciende, se conecta al Wi-Fi y tiene espacio de sobra. En lugar de dejarlo parado, puedes convertirlo en un pequeño servidor de archivos para tu casa: un lugar para guardar y acceder a fotos, videos y documentos por la red, sin nube y sin mensualidad.
 
 Esta guía muestra el camino completo con **DogNAS**, una app gratuita que hace que el dispositivo funcione como servidor de archivos en tu red Wi-Fi local.
@@ -82,6 +89,12 @@ Capturas de pantalla reales de la app: el servidor encendido, el código QR del 
 ![Cola de transferencias en el celular](assets/shots/es/lite-transfers.webp)
 
 ## Preguntas frecuentes
+
+?? ¿Un celular Android viejo puede ser un servidor doméstico?
+Sí, para archivos: fotos, videos y documentos guardados en casa y accedidos por Wi-Fi. Para RAID, una unidad de red de Windows o mucha gente viendo contenido a la vez, un NAS de verdad es la herramienta mejor.
+
+?? ¿Qué no hace un servidor Android viejo?
+No junta discos, no habla SMB, NFS ni WebDAV y no funciona fuera de tu Wi-Fi de casa. Tampoco es una copia de seguridad: guarda una copia independiente de lo que importa.
 
 ?? ¿Necesito una cuenta de nube o internet?
 No necesitas cuenta. Tus archivos viajan por el Wi-Fi de tu casa entre tus propios dispositivos, sin nube de por medio.
