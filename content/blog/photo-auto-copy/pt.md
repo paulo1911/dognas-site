@@ -47,11 +47,11 @@ Você precisa de um servidor DogNAS em casa, ligado, e do DogNAS Client 1.2.0 ou
 4. **Decida sobre as fotos que já existem.** Deixe "Incluir fotos que já estão no celular" ligado se quiser que a primeira execução envie também a sua biblioteca atual.
 5. **Ligue "Fazer backup das fotos automaticamente".** Deixe "Somente no Wi-Fi" ligado, a menos que o seu plano de dados seja generoso.
 6. **Toque em "Fazer backup agora"** para rodar uma vez e ver funcionando. O status mostra o número de arquivos copiados.
-7. **Confira no servidor.** Abra a lista de arquivos do Client, entre na pasta de destino e abra alguns arquivos.
+7. **Confira no servidor.** Abra a lista de arquivos do Client, entre na pasta de destino e abra alguns arquivos. Para álbuns, a pasta padrão se chama `Fotos do celular`, como na captura abaixo.
 
-![Tela Backup do DogNAS Client com a cópia automática ligada, só no Wi-Fi, fotos e vídeos e um álbum selecionado. O app aparece em inglês.](assets/blog/photo-auto-copy/settings-pt.webp)
+![Tela Backup do DogNAS Client com a cópia automática ligada, só no Wi-Fi, fotos e vídeos e um álbum selecionado.](assets/blog/photo-auto-copy/settings-pt.webp)
 
-![As fotos copiadas no servidor DogNAS, em miniaturas, no explorador de arquivos do Client. O app aparece em inglês.](assets/blog/photo-auto-copy/grid-pt.webp)
+![As fotos copiadas no servidor DogNAS, em miniaturas, no explorador de arquivos do Client.](assets/blog/photo-auto-copy/grid-pt.webp)
 
 ## O que testamos e o que ainda não
 

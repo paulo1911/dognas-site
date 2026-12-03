@@ -47,11 +47,11 @@ Necesitas un servidor DogNAS en casa, encendido, y DogNAS Client 1.2.0 o más nu
 4. **Decide qué hacer con las fotos que ya existen.** Deja "Incluir fotos que ya están en el móvil" activado si quieres que la primera ejecución envíe también tu biblioteca actual.
 5. **Activa "Copiar fotos automáticamente".** Deja "Solo con Wi-Fi" activado, salvo que tengas un plan de datos generoso.
 6. **Toca "Copiar ahora"** para ejecutarla una vez y verla funcionar. El estado muestra el número de archivos copiados.
-7. **Comprueba en el servidor.** Abre la lista de archivos del Client, entra en la carpeta de destino y abre algunos archivos.
+7. **Comprueba en el servidor.** Abre la lista de archivos del Client, entra en la carpeta de destino y abre algunos archivos. Para los álbumes, la carpeta predeterminada se llama `Fotos do celular` (el nombre está en portugués sea cual sea el idioma de la app), como en la captura de abajo.
 
-![Pantalla Copia de seguridad de DogNAS Client con la copia automática activada, solo Wi-Fi, fotos y videos y un álbum seleccionado. La app aparece en inglés.](assets/blog/photo-auto-copy/settings-es.webp)
+![Pantalla Copia de seguridad de DogNAS Client con la copia automática activada, solo Wi-Fi, fotos y videos y un álbum seleccionado.](assets/blog/photo-auto-copy/settings-es.webp)
 
-![Las fotos copiadas en el servidor DogNAS, en miniaturas, en el explorador de archivos del Client. La app aparece en inglés.](assets/blog/photo-auto-copy/grid-es.webp)
+![Las fotos copiadas en el servidor DogNAS, en miniaturas, en el explorador de archivos del Client.](assets/blog/photo-auto-copy/grid-es.webp)
 
 ## Qué probamos y qué no
 

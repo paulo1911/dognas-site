@@ -47,7 +47,7 @@ You need a DogNAS server at home, running, and DogNAS Client 1.2.0 or newer on t
 4. **Decide about the photos already there.** Leave "Include photos already on the phone" on if you want the first run to send your existing library too.
 5. **Turn on "Back up photos automatically".** Keep Wi-Fi only on unless you have a generous data plan.
 6. **Tap "Back up now"** to run it once and see it work. The status shows the number of files copied.
-7. **Check on the server.** Open the Client's file list, go into the destination folder and open a few files.
+7. **Check on the server.** Open the Client's file list, go into the destination folder and open a few files. For albums the default folder is called `Fotos do celular` (the name is in Portuguese whatever the app language), as in the screenshot below.
 
 ![DogNAS Client Backup screen with the automatic copy switch on, Wi-Fi only, photos and videos, and one album selected. The app is shown in English.](assets/blog/photo-auto-copy/settings-en.webp)
 
