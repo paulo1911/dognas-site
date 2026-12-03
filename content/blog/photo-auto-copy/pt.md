@@ -12,9 +12,11 @@ cover_alt: Ilustração de um celular com uma seta tirando arquivos ao lado da t
 social_image: assets/blog/photo-auto-copy/social-pt.jpg
 cta: client
 related: [free-phone-space, photos-3-2-1, google-storage-full, old-android-server, whatsapp-media]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-02
+published: 2026-12-02
 updated: 2026-12-02
 ---
 **O DogNAS Client pode copiar sozinho as fotos e vídeos do seu Android para um servidor DogNAS em casa**, a cada poucas horas, pelo seu Wi-Fi e sem nenhuma conta de nuvem no meio. Você escolhe os álbuns, liga a opção uma vez e as fotos novas passam a ir para o seu próprio servidor. É uma cópia, não um cofre: ele acrescenta arquivos no servidor e nunca apaga nada do celular.
