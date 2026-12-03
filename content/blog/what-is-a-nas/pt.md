@@ -11,9 +11,11 @@ cover_alt: Ilustração de um HD ao lado da tela do servidor DogNAS
 social_image: assets/blog/what-is-a-nas/social-pt.jpg
 cta: server
 related: [nas-vs-android, home-nas, old-android-server, photos-3-2-1]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
+published: 2026-12-03
 updated: 2026-12-03
 ---
 Um NAS (*network-attached storage*, armazenamento ligado à rede) é um armazenamento que vive na sua rede doméstica em vez de ficar espetado em um computador só. Celulares, PCs e TVs no mesmo Wi-Fi guardam e buscam arquivos nele, sem conta em nuvem no meio. Essa é a ideia toda; o resto desta página explica para que ele serve, o que ele não é e como escolher.
