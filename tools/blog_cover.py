@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PILLAR_COLOR = {'reuse': (229, 72, 59), 'storage': (31, 185, 138), 'sftp': (79, 140, 255), 'compare': (245, 165, 36)}
 # group -> (pictogram, app screenshot)
 COVERS = {'old-android-server': ('phone-wifi', 'server-status'), 'old-tablet': ('tablet', 'server-monitor'), 'old-laptop-hdd': ('disk', 'server-monitor'),
-          'old-phone-ideas': ('phone-spark', 'lite-home'), 'free-phone-space': ('phone-out', 'lite-files'), 'cloud-subscription-savings': ('cloud-coin', 'server-status'),
+          'old-phone-ideas': ('phone-spark', 'lite-home'), 'free-phone-space': ('phone-out', 'lite-files'), 'photo-auto-copy': ('phone-out', 'client-files'), 'cloud-subscription-savings': ('cloud-coin', 'server-status'),
           'pc-phone-transfer': ('pc-phone', 'lite-transfers'), 'sftp-explained': ('lock', 'server-qr'), 'sftp-clients': ('terminal', 'lite-files'),
           'nas-vs-android': ('versus', 'server-status'), 'home-nas': ('house', 'lite-files'), 'sell-or-reuse': ('recycle', 'lite-home'), 'dognas-vs-alternatives': ('versus', 'server-status')}
 ICON_ALT = {  # cover_alt = pictogram + screen (the covers carry no text)
@@ -22,7 +22,7 @@ ICON_ALT = {  # cover_alt = pictogram + screen (the covers carry no text)
  'lock': dict(en='a padlock', pt='um cadeado', es='un candado'), 'terminal': dict(en='a terminal window', pt='uma janela de terminal', es='una ventana de terminal'),
  'versus': dict(en='a NAS box facing a phone', pt='uma caixa de NAS diante de um celular', es='una caja de NAS frente a un celular'), 'house': dict(en='a house with a storage box', pt='uma casa com uma caixa de armazenamento', es='una casa con una caja de almacenamiento'),
  'recycle': dict(en='a phone with recycling arrows', pt='um celular com setas de reciclagem', es='un celular con flechas de reciclaje')}
-SCREEN = {'server': dict(en='the DogNAS server screen', pt='a tela do servidor DogNAS', es='la pantalla del servidor DogNAS'), 'lite': dict(en='the DogNAS Client Lite screen', pt='a tela do DogNAS Client Lite', es='la pantalla del DogNAS Client Lite')}
+SCREEN = {'server': dict(en='the DogNAS server screen', pt='a tela do servidor DogNAS', es='la pantalla del servidor DogNAS'), 'client': dict(en='the DogNAS Client screen', pt='a tela do DogNAS Client', es='la pantalla del DogNAS Client'), 'lite': dict(en='the DogNAS Client Lite screen', pt='a tela do DogNAS Client Lite', es='la pantalla del DogNAS Client Lite')}
 JOIN = dict(en='Illustration of {i} next to {s}', pt='Ilustração de {i} ao lado d{s}', es='Ilustración de {i} junto a {s}')
 
 
