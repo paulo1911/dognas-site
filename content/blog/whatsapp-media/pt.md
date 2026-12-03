@@ -11,11 +11,11 @@ cover: assets/blog/free-phone-space/cover-pt.webp
 cover_alt: Ilustração de um celular com uma seta tirando arquivos ao lado da tela do DogNAS Client Lite
 social_image: assets/blog/free-phone-space/social-pt.jpg
 cta: client
-related: [free-phone-space, old-android-server, pc-phone-transfer]
+related: [free-phone-space, old-android-server, pc-phone-transfer, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-11-01
-updated: 2026-11-02
+updated: 2026-12-03
 published: 2026-11-02
 ---
 **O WhatsApp enche o celular porque, por padrão, baixa e guarda no aparelho as fotos, vídeos, áudios e documentos que passam pelos seus grupos**, mesmo os que você nunca abriu. A saída que preserva o que importa é copiar essas mídias para um lugar seu, conferir, e só então apagar do celular. As conversas em texto continuam no app.
@@ -72,7 +72,7 @@ Você precisa de um servidor DogNAS em casa. Um [Android antigo serve de servido
 
 - No WhatsApp, em Armazenamento e dados, ajuste o download automático para só Wi-Fi ou desligue-o para vídeos e documentos.
 - Silencie o download em grupos grandes.
-- Repita a cópia de tempos em tempos, por exemplo uma vez por mês. O envio é manual hoje; uma cópia automática ainda não faz parte do DogNAS.
+- Repita a cópia de tempos em tempos, por exemplo uma vez por mês. O envio das pastas do WhatsApp é manual. O DogNAS Client no Android (Pro) pode [copiar fotos e vídeos automaticamente](/pt/blog/copiar-fotos-do-celular-para-o-seu-servidor-automaticamente/), mas não testamos essa cópia automática nas pastas de mídia do WhatsApp.
 
 ## Perguntas frequentes
 

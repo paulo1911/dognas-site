@@ -10,13 +10,13 @@ cover: assets/blog/google-storage-full/cover-en.webp
 cover_alt: A phone running the DogNAS server, connected by cable, next to a hard drive in a stand, on a desk
 social_image: assets/blog/google-storage-full/social-en.jpg
 cta: server
-related: [google-storage-full, cloud-subscription-savings, android-nas-server, free-phone-space, pc-phone-transfer]
+related: [google-storage-full, cloud-subscription-savings, android-nas-server, free-phone-space, pc-phone-transfer, photo-auto-copy]
 status: published
 translation_review: reviewed
 reviewed_by: Paulo Leite
 created: 2026-11-27
 published: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-03
 ---
 Most people's photos live in two places: the phone and an app that syncs to the cloud. It feels safe, but it's less than it looks. If the phone is lost and the account gets locked, or the sync quietly stops, there's nothing left to go back to.
 
@@ -88,7 +88,7 @@ No. One server at home plus a copy outside the house already meets the rule. A s
 Yes, an Android 7.0 or newer, plugged in and on your Wi-Fi. The [Android NAS server guide](/blog/android-nas-server-guide/) shows what works and where it stops.
 
 ?? Will DogNAS back up my photos automatically?
-Not today. Sending is manual, through the Client or a computer. An automatic option is something we're working on, but we only count it once it's in the store.
+On Android, in part: DogNAS Client 1.2.0 (Pro) can copy your photos and videos to your server on a schedule. It only adds files and never deletes, and on its own it is not a full backup, so the 3-2-1 rule still applies. See [how to set it up](/en/blog/copy-phone-photos-to-your-own-server-automatically/). On iPhone, sending is manual.
 
 ## Where to start
 

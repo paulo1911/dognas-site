@@ -10,12 +10,12 @@ cover: assets/blog/google-storage-full/cover-es.webp
 cover_alt: Un móvil con el servidor DogNAS conectado por cable, junto a un disco duro en un soporte, sobre una mesa
 social_image: assets/blog/google-storage-full/social-es.jpg
 cta: server
-related: [android-nas-server, cloud-subscription-savings, free-phone-space, pc-phone-transfer, sftp-clients]
+related: [android-nas-server, cloud-subscription-savings, free-phone-space, pc-phone-transfer, sftp-clients, photo-auto-copy]
 status: published
 translation_review: reviewed
 created: 2026-11-26
 published: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-03
 ---
 Llega el aviso: "tu almacenamiento está casi lleno". Gmail puede dejar de recibir correos y Google Fotos deja de guardar lo que sacas. La salida más rápida es pagar un plan más grande. Pero la cuota no termina nunca, y el espacio de una cuenta siempre se vuelve a llenar.
 
@@ -99,3 +99,5 @@ No por sí solo. Es una copia en casa, que depende del dispositivo y del disco. 
 ## Por dónde empezar
 
 Abre la pantalla de almacenamiento de tu cuenta de Google, mira qué pesa y empieza con una exportación pequeña, solo para ver cómo funciona. Cuando el primer lote llegue bien al servidor, lo demás es repetir.
+
+Nuevo: [copia las fotos del celular a tu servidor automáticamente](/es/blog/copiar-fotos-del-celular-a-tu-servidor-automaticamente/) (DogNAS Client Pro, Android).
