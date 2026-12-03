@@ -11,8 +11,9 @@ cover_alt: Illustration of a NAS box facing a phone next to the DogNAS server sc
 social_image: assets/blog/sftp-vs-smb/social-en.jpg
 cta: server
 related: [sftp-explained, sftp-clients, nas-vs-android]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
 published: 2026-12-03
 updated: 2026-12-03

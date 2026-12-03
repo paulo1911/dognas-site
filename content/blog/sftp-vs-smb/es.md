@@ -11,8 +11,9 @@ cover_alt: Ilustración de una caja de NAS frente a un celular junto a la pantal
 social_image: assets/blog/sftp-vs-smb/social-es.jpg
 cta: server
 related: [sftp-explained, sftp-clients, nas-vs-android]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
 published: 2026-12-03
 updated: 2026-12-03
