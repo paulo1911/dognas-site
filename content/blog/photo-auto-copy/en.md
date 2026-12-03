@@ -12,9 +12,11 @@ cover_alt: Illustration of a phone with an arrow moving files out next to the Do
 social_image: assets/blog/photo-auto-copy/social-en.jpg
 cta: client
 related: [free-phone-space, photos-3-2-1, google-storage-full, old-android-server, whatsapp-media]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-02
+published: 2026-12-02
 updated: 2026-12-02
 ---
 **DogNAS Client can copy the photos and videos from your Android to a DogNAS server at home by itself**, every few hours, over your Wi-Fi and with no cloud account in between. You choose which albums, turn the option on once, and new pictures are sent to your own server. It is a copy, not a safe: it adds files to the server and never deletes anything on your phone.
