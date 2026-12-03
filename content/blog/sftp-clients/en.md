@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-01
+updated: 2026-12-03
 ---
 DogNAS speaks SFTP, so any program that understands that protocol can reach the files on your server. This guide shows how to connect four of the most used ones and helps you choose. If you don't yet know what SFTP is, start with [what SFTP is](/en/blog/what-is-sftp-access-android-server/).
 
@@ -68,6 +68,28 @@ For people who like automation and scripts.
 ![DogNAS Client Lite home screen](assets/shots/en/lite-home.webp)
 ![DogNAS files in Client Lite](assets/shots/en/lite-files.webp)
 ![Transfer queue on the phone](assets/shots/en/lite-transfers.webp)
+
+## Why it doesn't show up as a network drive
+
+Windows File Explorer and the Mac Finder don't connect to SFTP on their own, and DogNAS doesn't offer the Windows network-folder protocol (SMB). That's why you need one of the programs above: you open it, connect and copy, instead of finding the server under "Network".
+
+## If it doesn't connect
+
+1. **Same Wi-Fi.** The computer and the server must be on the same network, and the server app must be running.
+2. **Check the address again.** At home the router can hand the phone a new address after a restart; read the host and port again on the server's "how to connect your PC or iPhone" screen.
+3. **Guest network.** Some routers isolate devices on a guest network or Wi-Fi extender. Put both on the main network.
+4. **Typos.** Username and password are case-sensitive; copy them from the server screen.
+
+## Frequently asked questions
+
+?? Can I use it away from home?
+Not through this guide: it covers the home Wi-Fi, with the computer and the server on the same network.
+
+?? Which program should I pick if I only want to copy a few files?
+FileZilla on any system, WinSCP on Windows or Cyberduck on Mac. All three are free to start.
+
+?? Does DogNAS see my computer's folders?
+No. You copy files to and from the server from the program; the server never browses your computer.
 
 ## Precautions
 

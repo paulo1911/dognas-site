@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-24
+updated: 2026-12-03
 ---
 "Do I need a NAS, or will an old Android do?" It is the question of anyone who wants to keep photos, videos and documents at home without relying on the cloud. The honest answer is: it depends on what you will store and how much it is worth to you. This comparison shows where each option shines and where it falls short.
 
@@ -50,6 +50,25 @@ updated: 2026-11-24
 **An Android with DogNAS is enough when** you want to keep family photos, videos and documents, free up space on your phone, move files between devices and don't want to spend on hardware.
 
 **Buy a NAS when** several people stream video at the same time, you need disk redundancy, you want to run advanced services or you will keep many terabytes.
+
+## Five questions to decide
+
+1. **How many people use it at the same time?** One or two, an Android is fine; a whole house streaming video together points to a NAS.
+2. **What happens if a disk dies?** If losing it would be a disaster, you need a second copy in either case, and a NAS can add RAID on top.
+3. **How much will you store?** Family photos and documents fit; many terabytes of video do not.
+4. **Will you run anything besides files?** Containers and media servers need a NAS.
+5. **Do you want to spend anything today?** If not, start with the Android you already have.
+
+## Frequently asked questions
+
+?? Is an Android NAS slower than a traditional one?
+For copying photos and documents at home the difference rarely matters; with several large videos at once, a NAS is built for more.
+
+?? Can I start on the Android and move to a NAS later?
+Yes. DogNAS uses SFTP, which most NAS systems also speak, so you can copy your files over when you outgrow it.
+
+?? Does a NAS replace a backup?
+No. RAID keeps data available if one disk fails; it doesn't protect against deletion, theft or a fire.
 
 ## You can use both
 
