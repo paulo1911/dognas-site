@@ -71,5 +71,5 @@ PILLARS = {
 
 ASSIGN = {'android-nas-server': 'reuse', 'old-android-server': 'reuse', 'old-tablet': 'reuse', 'old-laptop-hdd': 'reuse', 'old-phone-ideas': 'reuse',
           'free-phone-space': 'storage', 'photo-auto-copy': 'storage', 'cloud-subscription-savings': 'storage', 'pc-phone-transfer': 'storage',
-          'what-is-a-nas': 'storage', 'google-photos-alternative': 'storage', 'home-lab-zero-budget': 'reuse', 'usb-flash-drive-otg': 'storage', 'sftp-explained': 'sftp', 'sftp-vs-smb': 'sftp', 'ip-changes-mdns': 'sftp', 'sftp-clients': 'sftp',
+          'what-is-a-nas': 'storage', 'google-photos-alternative': 'storage', 'home-lab-zero-budget': 'reuse', 'raid-is-not-backup': 'storage', 'usb-flash-drive-otg': 'storage', 'sftp-explained': 'sftp', 'sftp-vs-smb': 'sftp', 'ip-changes-mdns': 'sftp', 'sftp-clients': 'sftp',
           'nas-vs-android': 'compare', 'home-nas': 'compare', 'sell-or-reuse': 'compare', 'dognas-vs-alternatives': 'compare'}
