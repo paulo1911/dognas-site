@@ -10,7 +10,7 @@ cover: assets/blog/old-laptop-hdd/cover-pt.webp
 cover_alt: Ilustração de um HD ao lado da tela do servidor DogNAS
 social_image: assets/blog/old-laptop-hdd/social-pt.jpg
 cta: server
-related: [old-android-server, nas-vs-android, home-nas, tv-box-server, sftp-clients]
+related: [old-android-server, usb-flash-drive-otg, nas-vs-android, home-nas, tv-box-server, sftp-clients]
 status: published
 translation_review: reviewed
 created: 2026-10-28
@@ -42,7 +42,7 @@ Quando você troca o disco do notebook por um SSD, o antigo costuma ir para a ga
 
 - Um **HD ou SSD de notebook de 2,5"** que ainda funcione.
 - Um **case ou dock USB** que combine com a conexão do disco (a maioria dos discos de notebook é SATA; os bem antigos podem ser IDE).
-- Um **celular ou tablet Android com USB OTG**, e o cabo ou adaptador OTG certo. Como conferir o OTG do seu celular: veja as especificações, ou ligue um adaptador e um disco e veja se o app Arquivos o mostra.
+- Um **celular ou tablet Android com USB OTG**, e o cabo ou adaptador OTG certo. [Como o OTG funciona, como conferir o seu e o passo a passo completo para pendrive ou HD](/pt/blog/hd-ou-pendrive-na-rede-wifi-com-android-otg/).
 - O **DogNAS** nesse Android, que será o servidor.
 - Um **hub USB com alimentação**, se o disco não girar só com a energia do celular.
 
