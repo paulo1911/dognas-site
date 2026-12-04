@@ -194,6 +194,8 @@ def nas_section(L, base):
 def play(app, loc):
     # `referrer` lets Play Console attribute store visits to this site (the apps themselves collect nothing).
     return f"{PLAY[app]}&referrer=utm_source%3Ddognas.app%26utm_medium%3Dwebsite%26utm_campaign%3D{loc}"
+# Rating line (B only, since 2026-12-03): the owner reported 5.0 stars and 50+ reviews on the server's Play listing that day. It is a real
+# figure, not a placeholder; re-check it in the Play Console before every deploy that touches it and drop it if the rating falls.
 # SITE-PLAY experiment: A = current red button, B = official Google Play badge. Both are rendered; CSS shows one by html[data-pv].
 # Assignment 50/50 per browser in localStorage (no cookie); without storage the visitor sees A. B links carry the cta_id suffix `_b`.
 PV_SCRIPT = "<script>(function(){try{var v=localStorage.getItem('dognas_play_v');if(v!=='a'&&v!=='b'){v=Math.random()<.5?'a':'b';localStorage.setItem('dognas_play_v',v)}document.documentElement.setAttribute('data-pv',v)}catch(e){}})()</script>"
@@ -206,7 +208,7 @@ T = {
  'pt': dict(title='DogNAS — Servidor NAS no Android, em casa', desc='Transforme um celular, tablet ou TV box Android em servidor NAS da sua casa pelo Wi-Fi: fotos, vídeos e documentos em casa. Sem nuvem, sem mensalidade.',
    h1='Seu Android! Seu armazenamento particular.', lead='Seu tablet, celular ou TV box Android compatível vira um servidor NAS na sua casa: guarde e acesse fotos, vídeos e documentos pelo Wi-Fi. Sem nuvem, sem mensalidade e sem comprar equipamento.',
    points=['Use um Android que você já tem', 'Conecte outros celulares por QR Code', 'Comece grátis, sem assinatura'], cta='Baixar o DogNAS grátis',
-   micro='Android 7.0 ou superior · celular, tablet ou TV box · na mesma rede Wi-Fi. Confira os requisitos.', sub='Já tem o servidor? Baixe o Client Lite', sub_client='Já tem o servidor? Baixe o DogNAS Client', lite_alt='Prefere algo mais leve? Use o Client Lite',
+   rating='5,0 na Google Play · mais de 50 avaliações', rating_aria='Nota 5,0 de 5 na Google Play, mais de 50 avaliações', cc_h='Já tem o servidor? Conecte seu celular', cc_p='Tudo o que você precisa para liberar espaço no seu celular no dia a dia, aproveitando um Android antigo que você já tem!', cc_pts=['Veja, envie e baixe arquivos e pastas pelo Wi-Fi de casa', 'Escaneie documentos em PDF direto para o DogNAS', 'Backup automático de fotos e pastas do celular (Pro)'], cc_alt='Tela inicial do DogNAS Client com o botão Escanear QR Code', cc_btn='Baixar o DogNAS Client', cc_lite='Prefere algo mais leve? Use o Client Lite', micro='Android 7.0 ou superior · celular, tablet ou TV box · na mesma rede Wi-Fi. Confira os requisitos.', sub='Já tem o servidor? Baixe o Client Lite', sub_client='Já tem o servidor? Baixe o DogNAS Client', lite_alt='Prefere algo mais leve? Use o Client Lite',
    important='Seus arquivos ficam no armazenamento configurado no seu dispositivo servidor. O acesso depende da configuração de rede e das credenciais do DogNAS. Para arquivos importantes, mantenha uma cópia de backup independente.', important_h='Importante', cookies='Preferências de cookies',
    soon='Em breve na Google Play', get_server='Baixar o DogNAS (servidor)', get_lite='Baixar o DogNAS Client Lite', alt1='Servidor DogNAS online', alt2='Arquivos no DogNAS Client',
    who='Para quem é o DogNAS?',
@@ -260,7 +262,7 @@ T = {
  'en': dict(title='DogNAS — Android NAS server for your home', desc='Turn an Android phone, tablet or TV box into a home NAS server over Wi-Fi: photos, videos and documents kept at home. No cloud, no monthly fee.',
    h1='Your Android! Your private storage.', lead='Your compatible Android tablet, phone or TV box becomes a NAS server at home: keep and reach photos, videos and documents over Wi-Fi. No cloud, no monthly fee, and no hardware to buy.',
    points=['Use an Android you already own', 'Connect other phones with a QR Code', 'Start free, no subscription'], cta='Download DogNAS free',
-   micro='Android 7.0 or later · phone, tablet or TV box · same Wi-Fi network. Check the requirements.', sub='Already have the server? Get DogNAS Client Lite', sub_client='Already have the server? Get DogNAS Client', lite_alt='Want something lighter? Use Client Lite',
+   rating='Rated 5.0 on Google Play · 50+ reviews', rating_aria='Rated 5.0 out of 5 on Google Play, more than 50 reviews', cc_h='Already have the server? Connect your phone', cc_p='Everything you need to free up space on your phone day to day, using an old Android you already have!', cc_pts=['Browse, send and download files and folders over home Wi-Fi', 'Scan documents to PDF straight to your DogNAS', "Automatic backup of your phone's photos and folders (Pro)"], cc_alt='DogNAS Client home screen with the Scan QR Code button', cc_btn='Get DogNAS Client', cc_lite='Prefer something lighter? Use Client Lite', micro='Android 7.0 or later · phone, tablet or TV box · same Wi-Fi network. Check the requirements.', sub='Already have the server? Get DogNAS Client Lite', sub_client='Already have the server? Get DogNAS Client', lite_alt='Want something lighter? Use Client Lite',
    important='Your files stay in the storage set up on your server device. Access depends on your network setup and your DogNAS credentials. For important files, keep an independent backup copy.', important_h='Important', cookies='Cookie preferences',
    soon='Coming soon to Google Play', get_server='Get DogNAS (server)', get_lite='Get DogNAS Client Lite', alt1='DogNAS server online', alt2='Files in DogNAS Client',
    who='Who is DogNAS for?',
@@ -314,7 +316,7 @@ T = {
  'es': dict(title='DogNAS — Servidor NAS en Android, en casa', desc='Convierte un móvil, tableta o TV box Android en un servidor NAS por Wi-Fi: fotos, vídeos y documentos en casa. Sin nube, sin cuotas mensuales.',
    h1='¡Tu Android! Tu almacenamiento privado.', lead='Tu tableta, móvil o TV box Android compatible se convierte en un servidor NAS en tu casa: guarda y accede a fotos, vídeos y documentos por Wi-Fi. Sin nube, sin cuotas mensuales y sin comprar equipo.',
    points=['Usa un Android que ya tienes', 'Conecta otros móviles con un código QR', 'Empieza gratis, sin suscripción'], cta='Descargar DogNAS gratis',
-   micro='Android 7.0 o superior · móvil, tableta o TV box · misma red Wi-Fi. Consulta los requisitos.', sub='¿Ya tienes el servidor? Descarga DogNAS Client Lite', sub_client='¿Ya tienes el servidor? Descarga DogNAS Client', lite_alt='¿Prefieres algo más ligero? Usa Client Lite',
+   rating='5,0 en Google Play · más de 50 reseñas', rating_aria='Nota 5,0 de 5 en Google Play, más de 50 reseñas', cc_h='¿Ya tienes el servidor? Conecta tu celular', cc_p='¡Todo lo que necesitas para liberar espacio en tu celular en el día a día, aprovechando un Android viejo que ya tienes!', cc_pts=['Mira, envía y descarga archivos y carpetas por el Wi-Fi de casa', 'Escanea documentos a PDF directo a tu DogNAS', 'Backup automático de las fotos y carpetas del celular (Pro)'], cc_alt='Pantalla de inicio de DogNAS Client con el botón Escanear código QR', cc_btn='Descargar DogNAS Client', cc_lite='¿Prefieres algo más ligero? Usa Client Lite', micro='Android 7.0 o superior · móvil, tableta o TV box · misma red Wi-Fi. Consulta los requisitos.', sub='¿Ya tienes el servidor? Descarga DogNAS Client Lite', sub_client='¿Ya tienes el servidor? Descarga DogNAS Client', lite_alt='¿Prefieres algo más ligero? Usa Client Lite',
    important='Tus archivos se guardan en el almacenamiento configurado en tu dispositivo servidor. El acceso depende de la configuración de tu red y de las credenciales de DogNAS. Para archivos importantes, mantén una copia de respaldo independiente.', important_h='Importante', cookies='Preferencias de cookies',
    soon='Próximamente en Google Play', get_server='Descargar DogNAS (servidor)', get_lite='Descargar DogNAS Client Lite', alt1='Servidor DogNAS en línea', alt2='Archivos en DogNAS Client',
    who='¿Para quién es DogNAS?',
@@ -392,10 +394,18 @@ for L, t in T.items():
         seo.app('DogNAS Client Lite', {'pt': 'App leve e gratuito para Android que acessa os arquivos do seu DogNAS pelo Wi-Fi de casa.', 'en': 'Lightweight, free Android app that reaches your DogNAS files over your home Wi-Fi.', 'es': 'App ligera y gratuita para Android que accede a los archivos de tu DogNAS por el Wi-Fi de casa.'}[L], seo.PLAY_LITE, L, app_id='#app-lite')])
     faq_ld = seo.ld([seo.faq(t['faq'])])
     points = ''.join(f'<li>{x}</li>' for x in t['points'])
+    # Client CTA under "How it works" (moved from the hero 2026-12): step 2 is where the phone needs the app. Same A/B as the hero
+    # (html[data-pv]: button A, official badge B); no rating line here, the rating is the server's.
     if CLIENT_PLAY:
-        sub_cta = f'<a data-ev="client_store_click" data-loc="hero_client" href="{client_play('hero_client')}" rel="noopener">{t["sub_client"]}</a> · <a data-ev="lite_store_click" data-loc="hero_lite" href="{play("lite", "hero_lite")}" rel="noopener">{t["lite_alt"]}</a>'
+        f, alt_b = BADGE[L]
+        pts = ''.join(f'<li>{x}</li>' for x in t['cc_pts'])
+        client_block = (f'<div class="client-cta"><div class="cc-text"><h3>{t["cc_h"]}</h3><p>{t["cc_p"]}</p><ul>{pts}</ul>'
+                        f'<div class="cta"><a class="btn primary pv-a" data-ev="client_store_click" data-loc="how_client" href="{client_play("how_client")}" rel="noopener">{t["cc_btn"]}</a>'
+                        f'<a class="pv-b" data-ev="client_store_click" data-loc="how_client_b" href="{client_play("how_client_b")}" rel="noopener"><img src="{base}assets/badges/{f}.png" alt="{alt_b}" width="168" height="65"></a></div>'
+                        f'<a class="lite" data-ev="lite_store_click" data-loc="how_lite" href="{play("lite", "how_lite")}" rel="noopener">{t["cc_lite"]}</a></div>'
+                        f'{phone(sh + "client-home.webp", t["cc_alt"])}</div>')
     else:
-        sub_cta = f'<a data-ev="lite_store_click" data-loc="hero_secondary" href="{play("lite", "hero_secondary")}" rel="noopener">{t["sub"]}</a>'
+        client_block = ''
     aud = ''.join(f'<a class="aud aud-{k}" href="#{k}">{icon("home" if k == "casa" else "terminal")}<h3>{h}</h3><p>{p}</p><span>{more} →</span></a>' for k, h, p, more in t['aud'])
     def band(i, loc):
         h, btn = t['bands'][i]
@@ -427,13 +437,14 @@ for L, t in T.items():
 <section class="hero"><img class="logo" src="{base}assets/icon-240.webp" alt="DogNAS" width="120" height="120"><h1>{t['h1']}</h1><p>{t['lead']}</p>
 <ul class="points">{points}</ul>
 <div class="cta"><a class="btn primary pv-a" data-ev="server_store_click" data-loc="hero_primary" href="{play('server', 'hero_primary')}" rel="noopener">{t['cta']}</a>{play_badge(L, base, 'hero_primary')}</div>
-<p class="micro"><a data-ev="requirements_click" href="#requisitos">{t['micro']}</a></p>
-<p class="cta-sub">{sub_cta}</p></section>
+<p class="rating pv-bn" role="img" aria-label="{t['rating_aria']}"><span aria-hidden="true">★★★★★</span> {t['rating']}</p>
+<p class="micro"><a data-ev="requirements_click" href="#requisitos">{t['micro']}</a></p></section>
 <div class="phones">{phone(sh + 'server-status.webp', t['alt1'], True)}{phone(sh + 'client-files.webp', t['alt2'], True)}</div>
 </div>
 <section id="como-funciona" class="audience">
 <h2>{t['how_h2']}</h2><p class="lead">{t['how_lead']}</p>
 <div class="steps">{steps}</div>
+{client_block}
 <p class="note"><a href="#tech">{t['adv_link']}</a></p>
 {band(0, 'mid_how')}
 </section>
