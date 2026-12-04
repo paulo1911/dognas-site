@@ -11,9 +11,11 @@ cover_alt: Ilustração de uma nuvem com uma moeda ao lado da tela do DogNAS Cli
 social_image: assets/blog/google-photos-alternative/social-pt.jpg
 cta: server
 related: [google-storage-full, photo-auto-copy, photos-3-2-1, cloud-subscription-savings]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
+published: 2026-12-03
 updated: 2026-12-03
 ---
 **Dá para guardar as suas fotos num servidor em casa em vez de pagar por espaço na nuvem, mas é uma troca, não uma cópia do Google Fotos.** Em casa você ganha espaço seu, sem mensalidade e sem conta no meio. Você perde a busca por rosto ou lugar, o compartilhamento por link e o acesso de qualquer lugar. Esta página mostra os dois lados para você decidir.
