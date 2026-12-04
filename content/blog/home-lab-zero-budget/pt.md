@@ -11,9 +11,11 @@ cover_alt: Ilustração de um celular com faíscas de ideias ao lado da tela do 
 social_image: assets/blog/home-lab-zero-budget/social-pt.jpg
 cta: server
 related: [old-android-server, sftp-vs-smb, ip-changes-mdns, nas-vs-android]
-status: review
-translation_review: pending
+status: published
+translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
+published: 2026-12-03
 updated: 2026-12-03
 ---
 **Dá para começar um home lab com o Android antigo da gaveta, sem gastar nada, desde que você peça a ele o trabalho certo: um servidor de arquivos privado acessado por SFTP.** Ele ensina habilidades de verdade (rede, SSH, scripts, cópias) e para onde começam os containers, o RAID e as unidades de rede do Windows. Esta página lista os dois lados para você não perder um fim de semana.

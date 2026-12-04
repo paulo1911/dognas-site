@@ -11,9 +11,11 @@ cover_alt: Illustration of a phone with sparks of ideas next to the DogNAS serve
 social_image: assets/blog/home-lab-zero-budget/social-en.jpg
 cta: server
 related: [old-android-server, sftp-vs-smb, ip-changes-mdns, nas-vs-android]
-status: review
+status: published
 translation_review: reviewed
+reviewed_by: Paulo Leite
 created: 2026-12-03
+published: 2026-12-03
 updated: 2026-12-03
 ---
 **You can start a home lab with the old Android in your drawer, at no cost, as long as you ask it for the right job: a private file server you reach over SFTP.** It teaches real skills (networking, SSH, scripts, backups) and it stops where containers, RAID and Windows network drives begin. This page lists both sides so you do not waste a weekend.
