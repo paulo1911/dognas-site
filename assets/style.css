@@ -183,6 +183,9 @@ nav.lang a.blog-link { color:var(--text); font-weight:600; margin-right:6px; }
 
 /* SITE-PLAY experiment: variant B shows the official Google Play badge (unmodified; clear space = 1/4 of its height). */
 .pv-b { display:none; line-height:0; padding:8px; }
+.pv-bn { display:none; }
+html[data-pv=b] .hero .pv-bn { display:block; margin:2px 0 0; font-size:14px; color:var(--muted); }
+.hero .pv-bn span { color:#f5b301; letter-spacing:2px; margin-right:4px; }
 .pv-b img, .hero .pv-b img { display:block; height:96px; width:auto; max-width:none; border-radius:0; }
 html[data-pv=b] .pv-a { display:none; }
 html[data-pv=b] .pv-b { display:inline-block; }
