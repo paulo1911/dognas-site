@@ -50,6 +50,16 @@ table.plans th:last-child, table.plans td:last-child { color:var(--text); font-w
 table.plans thead th { color:var(--muted); font-weight:600; } table.plans thead th:last-child { color:var(--red); }
 table.plans tr:last-child td, table.plans tr:last-child th { border-bottom:0; }
 table.plans:not(.specs) tbody th { font-weight:400; }
+.client-cta { display:grid; grid-template-columns:1fr auto; gap:28px; align-items:center; margin:24px 0 4px; padding:20px 24px; border:1px solid var(--line); border-radius:18px; }
+.client-cta h3 { margin:0 0 6px; font-size:20px; } .client-cta p { margin:0 0 10px; color:var(--muted); font-size:15px; }
+.client-cta ul { list-style:none; margin:0 0 14px; padding:0; display:grid; gap:6px; font-size:15px; color:var(--text); }
+.client-cta li::before { content:"✓"; color:var(--green); font-weight:700; margin-right:8px; }
+.client-cta .cta { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0; }
+.client-cta .btn.primary { font-size:16px; padding:12px 18px; }
+.client-cta .pv-b { padding:4px 0; } .client-cta .pv-b img { height:64px; }
+.client-cta .lite { display:inline-block; margin-top:10px; color:var(--muted); font-size:14px; text-decoration:underline; } .client-cta .lite:hover { color:var(--text); }
+.client-cta .phone { width:190px; box-shadow:none; border-width:5px; border-radius:18px; } .client-cta .phone img { border-radius:13px; }
+@media (max-width:640px) { .client-cta { grid-template-columns:1fr; padding:18px; } .client-cta .phone { display:none; } }
 .note { color:var(--muted); font-size:14px; margin-top:10px; }
 .apps .card { display:flex; gap:14px; align-items:center; } .apps .card img { width:64px; height:64px; border-radius:16px; flex:none; }
 @media (max-width:760px) {
