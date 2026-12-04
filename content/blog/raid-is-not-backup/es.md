@@ -11,7 +11,7 @@ cover_alt: Ilustración de una caja de NAS frente a un celular junto a la pantal
 social_image: assets/blog/raid-is-not-backup/social-es.jpg
 cta: server
 related: [photos-3-2-1, home-nas, nas-vs-android, old-laptop-hdd, what-is-a-nas]
-status: review
+status: published
 translation_review: reviewed
 reviewed_by: Paulo Leite
 created: 2026-12-04
