@@ -10,7 +10,7 @@ cover: assets/blog/old-laptop-hdd/cover-en.webp
 cover_alt: Illustration of a hard drive next to the DogNAS server screen
 social_image: assets/blog/old-laptop-hdd/social-en.jpg
 cta: server
-related: [old-android-server, nas-vs-android, home-nas, tv-box-server, sftp-clients]
+related: [old-android-server, usb-flash-drive-otg, nas-vs-android, home-nas, tv-box-server, sftp-clients]
 status: published
 translation_review: reviewed
 created: 2026-10-28
@@ -42,7 +42,7 @@ When you swap a laptop's disk for an SSD, the old one usually goes into a drawer
 
 - A **2.5" laptop hard drive or SSD** that still works.
 - A **USB enclosure or dock** that fits the disk's connection (most laptop disks are SATA; very old ones may be IDE).
-- An **Android phone or tablet with USB OTG**, and the right OTG cable or adapter. How OTG works and how to check yours: look at the phone specifications, or plug in an adapter and a drive and see if the Files app shows it.
+- An **Android phone or tablet with USB OTG**, and the right OTG cable or adapter. [How OTG works, how to check yours, and the full walk-through for a USB drive or hard drive](/en/blog/put-usb-drive-hard-drive-on-wifi-network-android-otg/).
 - **DogNAS** on that Android, which will be the server.
 - A **powered USB hub**, if the disk will not spin up on the phone's power.
 
