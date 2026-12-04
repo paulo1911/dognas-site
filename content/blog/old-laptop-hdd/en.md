@@ -64,11 +64,34 @@ From then on, the disk is your server's storage, reached over your home Wi-Fi.
 
 - **In daily use:** our own home server, a Samsung Galaxy S20 FE, keeps its files on a 500 GB hard disk. We have not measured speed or wear over time, so treat it as a working example, not a benchmark.
 - **Tested:** a 128 GB USB drive on an Android TV box. The first-run wizard offered it, and transfers ran at the same speed as the box's internal storage, so the disk was not the limit ([the full test](/en/blog/android-tv-box-as-home-server/)).
-- **Not measured:** how long a spinning disk lasts over time or its speed over a long run. Results depend on the device, the enclosure and the disk, so test before you rely on it.
+- **Measured:** the speed numbers in the next section.
+- **Not measured:** how long a spinning disk lasts over time. Results depend on the device, the enclosure and the disk, so test before you rely on it.
 
 ## Hard disk or SSD?
 
 An **SSD** draws less power, makes no noise and has no moving parts, which helps with a phone's port. A **hard disk** often holds more and is more likely to need a powered hub. In both cases the Wi-Fi and the Android are usually the bottleneck, not the disk.
+
+## How fast is it? Our numbers
+
+We measured our own server: a Samsung Galaxy S20 FE with a 500 GB hard disk, on a 5 GHz Wi-Fi 6 network (1,200 Mbps link). The client was a Mac with an SFTP client on the same 5 GHz network. Each figure is a single run, so read them as a guide, not a benchmark.
+
+| Test | Time | Speed |
+|---|---|---|
+| Send 1 GB, alone | 31 s | 34.6 MB/s |
+| Send 2 GB, alone | 59 s | 36.2 MB/s |
+| Download 1 GB, alone | 39 s | 27.4 MB/s |
+| Download 2 GB, alone | 66 s | 32.7 MB/s |
+| Two 1 GB sends at once | 64 s in total | 17 to 18 MB/s each |
+| Two 2 GB sends at once | 127 s in total | 17 MB/s each |
+| 2 GB send and 2 GB download at once | 170 s in total | 18.1 and 13.1 MB/s |
+
+![The DogNAS server screen on the Galaxy S20 FE while it receives a file: 2 clients, 29.7 MB/s.](assets/blog/old-laptop-hdd/server-receiving.jpg)
+
+- **One file at a time:** a 1 GB file takes about half a minute to a little under a minute, and 2 GB about a minute.
+- **Several at once:** the total stays near 35 MB/s and is shared among the transfers, so two at once take about twice as long each.
+- **The phone and the app matter.** From a mid-range phone using the DogNAS Client on the same 5 GHz network, we saw about 5.6 MB/s sending and 3.5 to 4.3 MB/s downloading, so the speed you get depends on the device you use, not only on the server and the disk.
+
+That is plenty for photos, documents and the occasional video. It is not the speed of a wired NAS, and an old phone on a weak Wi-Fi (2.4 GHz, far from the router) will be slower.
 
 ## Limits you should know
 
@@ -97,7 +120,7 @@ Often for a hard disk, because a phone's port may not supply enough current. SSD
 exFAT for large files, or FAT32 if you do not have files over 4 GB. Some devices also read NTFS, others do not.
 
 ?? Is it faster than the phone's internal storage?
-Do not count on it. In our TV box test the disk matched the internal storage, and the Wi-Fi and the device were the limit.
+Do not count on it. In our TV box test the disk matched the internal storage, and the Wi-Fi and the device were the limit. On our own server with a 500 GB hard disk over 5 GHz Wi-Fi, a single large file moved at about 27 to 36 MB/s.
 
 ?? Can I plug several disks in and have one big volume?
 No. DogNAS does not combine disks. Each one is separate storage.

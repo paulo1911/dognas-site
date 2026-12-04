@@ -64,11 +64,34 @@ Daí em diante, o disco é o armazenamento do seu servidor, alcançado pelo Wi-F
 
 - **Em uso diário:** o nosso próprio servidor de casa, um Samsung Galaxy S20 FE, guarda os arquivos num HD de 500 GB. Não medimos velocidade nem desgaste ao longo do tempo, então veja como um exemplo que funciona, não como um benchmark.
 - **Testado:** um HD USB de 128 GB numa TV box Android. O assistente do primeiro uso o ofereceu, e as transferências tiveram a mesma velocidade do armazenamento interno da caixa, então o disco não era o limite ([o teste completo](/pt/blog/tv-box-android-como-servidor-de-arquivos/)).
-- **Não medido:** a duração do disco ao longo do tempo nem a velocidade numa execução longa. O resultado depende do aparelho, do case e do disco, então teste antes de depender dele.
+- **Medido:** os números de velocidade da próxima seção.
+- **Não medido:** a duração do disco ao longo do tempo. O resultado depende do aparelho, do case e do disco, então teste antes de depender dele.
 
 ## HD ou SSD?
 
 Um **SSD** gasta menos energia, não faz barulho e não tem partes móveis, o que ajuda com a porta de um celular. Um **HD** costuma ter mais espaço e é mais provável de precisar de um hub com alimentação. Nos dois casos, o Wi-Fi e o Android costumam ser o gargalo, não o disco.
+
+## Qual é a velocidade? Os nossos números
+
+Medimos o nosso próprio servidor: um Samsung Galaxy S20 FE com um HD de 500 GB, numa rede Wi-Fi 6 de 5 GHz (link de 1.200 Mbps). O cliente foi um Mac com um cliente SFTP na mesma rede de 5 GHz. Cada número é de uma execução só, então use como referência, não como benchmark.
+
+| Teste | Tempo | Velocidade |
+|---|---|---|
+| Envio de 1 GB, sozinho | 31 s | 34,6 MB/s |
+| Envio de 2 GB, sozinho | 59 s | 36,2 MB/s |
+| Download de 1 GB, sozinho | 39 s | 27,4 MB/s |
+| Download de 2 GB, sozinho | 66 s | 32,7 MB/s |
+| Dois envios de 1 GB ao mesmo tempo | 64 s no total | 17 a 18 MB/s cada |
+| Dois envios de 2 GB ao mesmo tempo | 127 s no total | 17 MB/s cada |
+| Envio de 2 GB e download de 2 GB ao mesmo tempo | 170 s no total | 18,1 e 13,1 MB/s |
+
+![A tela do servidor DogNAS no Galaxy S20 FE recebendo um arquivo: 2 clientes, 29,7 MB/s.](assets/blog/old-laptop-hdd/server-receiving.jpg)
+
+- **Um arquivo por vez:** um arquivo de 1 GB leva de meio minuto a pouco menos de um minuto, e 2 GB cerca de um minuto.
+- **Vários ao mesmo tempo:** o total fica perto de 35 MB/s e é dividido entre as transferências, então dois ao mesmo tempo levam cerca do dobro do tempo cada.
+- **O celular e o app importam.** Num celular intermediário usando o DogNAS Client na mesma rede de 5 GHz, vimos cerca de 5,6 MB/s no envio e de 3,5 a 4,3 MB/s no download, então a velocidade que você tem depende do aparelho que usa, não só do servidor e do disco.
+
+É bastante para fotos, documentos e um vídeo de vez em quando. Não é a velocidade de um NAS com cabo, e um celular antigo num Wi-Fi fraco (2,4 GHz, longe do roteador) será mais lento.
 
 ## Limites que você deve conhecer
 
@@ -97,7 +120,7 @@ Muitas vezes para um HD, porque a porta do celular pode não dar corrente sufici
 exFAT para arquivos grandes, ou FAT32 se você não tem arquivos acima de 4 GB. Alguns aparelhos também leem NTFS, outros não.
 
 ?? É mais rápido que o armazenamento interno do celular?
-Não conte com isso. No nosso teste da TV box, o disco igualou o armazenamento interno, e o Wi-Fi e o aparelho eram o limite.
+Não conte com isso. No nosso teste da TV box, o disco igualou o armazenamento interno, e o Wi-Fi e o aparelho eram o limite. No nosso próprio servidor com HD de 500 GB em Wi-Fi 5 GHz, um arquivo grande por vez andou a cerca de 27 a 36 MB/s.
 
 ?? Posso ligar vários discos e ter um volume grande?
 Não. O DogNAS não junta discos. Cada um é um armazenamento separado.

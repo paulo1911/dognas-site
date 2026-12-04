@@ -64,11 +64,34 @@ Desde entonces, el disco es el almacenamiento de tu servidor, al que llegas por 
 
 - **En uso diario:** nuestro propio servidor de casa, un Samsung Galaxy S20 FE, guarda los archivos en un disco duro de 500 GB. No medimos velocidad ni desgaste a lo largo del tiempo, así que míralo como un ejemplo que funciona, no como un benchmark.
 - **Probado:** un disco USB de 128 GB en una TV box Android. El asistente del primer uso lo ofreció, y las transferencias tuvieron la misma velocidad que el almacenamiento interno de la caja, así que el disco no era el límite ([la prueba completa](/es/blog/tv-box-android-como-servidor-de-archivos/)).
-- **No medido:** la duración del disco con el tiempo ni la velocidad en una ejecución larga. El resultado depende del dispositivo, de la caja y del disco, así que prueba antes de depender de él.
+- **Medido:** los números de velocidad de la siguiente sección.
+- **No medido:** la duración del disco con el tiempo. El resultado depende del dispositivo, de la caja y del disco, así que prueba antes de depender de él.
 
 ## ¿Disco duro o SSD?
 
 Un **SSD** gasta menos energía, no hace ruido y no tiene partes móviles, lo que ayuda con el puerto de un celular. Un **disco duro** suele tener más espacio y es más probable que necesite un hub con alimentación. En ambos casos, el Wi-Fi y el Android suelen ser el cuello de botella, no el disco.
+
+## ¿Qué tan rápido es? Nuestros números
+
+Medimos nuestro propio servidor: un Samsung Galaxy S20 FE con un disco duro de 500 GB, en una red Wi-Fi 6 de 5 GHz (enlace de 1.200 Mbps). El cliente fue una Mac con un cliente SFTP en la misma red de 5 GHz. Cada cifra es de una sola ejecución, así que úsala como guía, no como benchmark.
+
+| Prueba | Tiempo | Velocidad |
+|---|---|---|
+| Envío de 1 GB, solo | 31 s | 34,6 MB/s |
+| Envío de 2 GB, solo | 59 s | 36,2 MB/s |
+| Descarga de 1 GB, solo | 39 s | 27,4 MB/s |
+| Descarga de 2 GB, solo | 66 s | 32,7 MB/s |
+| Dos envíos de 1 GB a la vez | 64 s en total | 17 a 18 MB/s cada uno |
+| Dos envíos de 2 GB a la vez | 127 s en total | 17 MB/s cada uno |
+| Envío de 2 GB y descarga de 2 GB a la vez | 170 s en total | 18,1 y 13,1 MB/s |
+
+![La pantalla del servidor DogNAS en el Galaxy S20 FE recibiendo un archivo: 2 clientes, 29,7 MB/s.](assets/blog/old-laptop-hdd/server-receiving.jpg)
+
+- **Un archivo a la vez:** un archivo de 1 GB tarda de medio minuto a poco menos de un minuto, y uno de 2 GB cerca de un minuto.
+- **Varios a la vez:** el total se queda cerca de 35 MB/s y se reparte entre las transferencias, así que dos a la vez tardan cerca del doble cada una.
+- **El celular y la app importan.** Desde un celular de gama media usando el DogNAS Client en la misma red de 5 GHz, vimos cerca de 5,6 MB/s al enviar y de 3,5 a 4,3 MB/s al descargar, así que la velocidad que obtienes depende del dispositivo que uses, no solo del servidor y del disco.
+
+Es de sobra para fotos, documentos y algún video. No es la velocidad de un NAS con cable, y un celular viejo con Wi-Fi débil (2,4 GHz, lejos del router) será más lento.
 
 ## Límites que debes conocer
 
@@ -97,7 +120,7 @@ A menudo para un disco duro, porque el puerto del celular puede no dar corriente
 exFAT para archivos grandes, o FAT32 si no tienes archivos de más de 4 GB. Algunos dispositivos también leen NTFS, otros no.
 
 ?? ¿Es más rápido que el almacenamiento interno del celular?
-No cuentes con eso. En nuestra prueba de la TV box, el disco igualó al almacenamiento interno, y el Wi-Fi y el dispositivo eran el límite.
+No cuentes con eso. En nuestra prueba de la TV box, el disco igualó al almacenamiento interno, y el Wi-Fi y el dispositivo eran el límite. En nuestro propio servidor con disco de 500 GB y Wi-Fi de 5 GHz, un archivo grande a la vez se movió a cerca de 27 a 36 MB/s.
 
 ?? ¿Puedo conectar varios discos y tener un volumen grande?
 No. DogNAS no junta discos. Cada uno es un almacenamiento separado.
