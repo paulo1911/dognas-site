@@ -10,7 +10,7 @@ cover: assets/blog/old-laptop-hdd/cover-es.webp
 cover_alt: Ilustración de un disco duro junto a la pantalla del servidor DogNAS
 social_image: assets/blog/old-laptop-hdd/social-es.jpg
 cta: server
-related: [old-android-server, nas-vs-android, home-nas, tv-box-server, sftp-clients]
+related: [old-android-server, usb-flash-drive-otg, nas-vs-android, home-nas, tv-box-server, sftp-clients]
 status: published
 translation_review: reviewed
 created: 2026-10-28
@@ -42,7 +42,7 @@ Cuando cambias el disco de la laptop por un SSD, el viejo suele ir al cajón. To
 
 - Un **disco duro o SSD de laptop de 2,5"** que aún funcione.
 - Una **caja o base USB** que coincida con la conexión del disco (la mayoría de los discos de laptop son SATA; los muy viejos pueden ser IDE).
-- Un **celular o tableta Android con USB OTG**, y el cable o adaptador OTG correcto. Cómo comprobar el OTG de tu celular: mira las especificaciones, o conecta un adaptador y un disco y mira si la app Archivos lo muestra.
+- Un **celular o tableta Android con USB OTG**, y el cable o adaptador OTG correcto. [Cómo funciona el OTG, cómo comprobar el tuyo y el paso a paso completo para memoria USB o disco duro](/es/blog/disco-o-memoria-usb-en-red-wifi-con-android-otg/).
 - **DogNAS** en ese Android, que será el servidor.
 - Un **hub USB con alimentación**, si el disco no gira solo con la energía del celular.
 

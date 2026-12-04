@@ -11,7 +11,7 @@ cover_alt: Ilustración de una caja de NAS frente a un celular junto a la pantal
 social_image: assets/blog/raspberry-pi-vs-android/social-es.jpg
 cta: server
 related: [nas-vs-android, home-lab-zero-budget, old-android-server, raid-is-not-backup, what-is-a-nas]
-status: review
+status: published
 translation_review: reviewed
 reviewed_by: Paulo Leite
 created: 2026-12-04
