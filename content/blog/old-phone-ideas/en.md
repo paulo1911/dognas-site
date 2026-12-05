@@ -1,9 +1,10 @@
 ---
 slug: what-to-do-with-an-old-android-phone
-title: Old Android phone ideas: 10 useful things to do with it
+title: Repurpose an old Android phone: 10 ideas and uses
 summary: Camera, webcam, media hub, file server and more: 10 uses for the Android sitting in a drawer, and how to pick the best one for you.
-meta_title: Old Android Phone Ideas: 10 Ways to Repurpose It | DogNAS
-meta_description: Old Android phone ideas: 10 ways to repurpose it, from a file server and security camera to a webcam or media hub, with the limits of each one.
+meta_title: Repurpose an Old Android Phone: 10 Uses | DogNAS
+meta_description: 10 uses for an old Android phone, from a file server and security camera to a webcam or GPS. What each needs and where it falls short.
+updated: 2026-12-04
 pillar: reuse
 tags: [old phone, reuse android, ideas, file server]
 cover: assets/blog/old-phone-ideas/cover-en.webp
@@ -15,9 +16,8 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
 ---
-Almost everyone has an old phone put away. Throwing it out is a waste and selling it brings little. The good news is that an Android that still turns on and joins Wi-Fi can be repurposed for a lot of things. Here are 10 ideas, with what each one asks of you, so you can pick the one that fits the phone you have.
+Almost everyone has an old phone put away. Throwing it out is a waste and selling it brings little. An Android that still turns on and joins Wi-Fi has plenty of uses. Here are 10 ways to repurpose it, with what each one asks of you, so you can pick the one that fits your phone.
 
 > [!takeaways]
 > - Check the phone first: a **swollen battery** means recycle it, do not use it. An old Android that still charges and joins Wi-Fi is enough for most of these uses.
