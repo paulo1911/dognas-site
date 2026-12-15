@@ -3,7 +3,7 @@ slug: reutilizar-disco-de-laptop-como-almacenamiento
 title: Reutilizar el disco (o SSD) de una laptop vieja como NAS doméstico con un Android
 summary: El disco que sobró de una laptop puede convertirse en el almacenamiento de un servidor doméstico privado que corre en un Android viejo. Qué revisar, qué necesitas, los pasos, la energía y los límites.
 meta_title: Reutilizar el disco de una laptop como NAS doméstico | DogNAS
-meta_description: Cómo reutilizar un disco duro o SSD de laptop como almacenamiento de NAS doméstico con un Android: revisar el disco, caja USB, OTG, energía, formato, pasos y límites.
+meta_description: ¿Tienes un disco de laptop vieja guardado? Ponlo en una caja USB, conéctalo a un Android y compártelo por Wi-Fi. Qué necesitas, pasos y límites.
 pillar: reuse
 tags: [disco de laptop, reutilizar disco viejo, caja usb, usb otg, nas doméstico, android nas, almacenamiento]
 cover: assets/blog/old-laptop-hdd/cover-es.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 **Sí: el disco duro o SSD de una laptop vieja puede ser el almacenamiento de un NAS doméstico que corre en un Android viejo.** Pon el disco en una caja USB, conéctalo a un Android con soporte de USB OTG, dile a DogNAS que guarde ahí los archivos, y tus otros dispositivos llegan a él por Wi-Fi. Esta página cubre qué revisar en el disco, qué necesitas, los pasos, el problema de la energía y los límites.
 

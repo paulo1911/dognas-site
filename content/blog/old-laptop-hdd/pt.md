@@ -3,7 +3,7 @@ slug: reaproveitar-hd-de-notebook-como-armazenamento
 title: Reaproveitar o HD (ou SSD) de um notebook antigo como NAS doméstico com um Android
 summary: O disco que sobrou de um notebook pode virar o armazenamento de um servidor doméstico privado rodando num Android antigo. O que conferir, o que você precisa, os passos, a energia e os limites.
 meta_title: Reaproveitar o HD de notebook como NAS doméstico | DogNAS
-meta_description: Como reaproveitar um HD ou SSD de notebook como armazenamento de NAS doméstico com um Android: conferir o disco, case USB, OTG, energia, formato, passos e limites.
+meta_description: Tem um HD de notebook antigo guardado? Coloque num case USB, ligue a um Android e compartilhe pelo Wi-Fi. O que você precisa, passos e limites.
 pillar: reuse
 tags: [hd de notebook, reaproveitar hd antigo, case usb, usb otg, nas doméstico, android nas, armazenamento]
 cover: assets/blog/old-laptop-hdd/cover-pt.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 **Sim: o HD ou SSD de um notebook antigo pode ser o armazenamento de um NAS doméstico rodando num Android antigo.** Coloque o disco num case USB, ligue num Android com suporte a USB OTG, diga ao DogNAS que guarde os arquivos ali, e os outros aparelhos o alcançam pelo Wi-Fi. Esta página cobre o que conferir no disco, o que você precisa, os passos, o problema da energia e os limites.
 
