@@ -2,8 +2,8 @@
 slug: home-nas-without-buying-a-nas
 title: A home NAS without buying a NAS: use the Android you already own
 summary: To keep your family's photos, videos and documents at home you don't always need to buy a NAS. See when an old Android is enough and when it isn't.
-meta_title: Home NAS without buying a NAS: use an Android | DogNAS
-meta_description: Build a home NAS server on an old Android, with no new hardware and no monthly fee. See what it does well, its limits and when to buy a NAS.
+meta_title: Home NAS Without Buying a NAS: Use an Old Android | DogNAS
+meta_description: Do you need to buy a NAS? Not always: an old Android can keep your photos and files at home over Wi-Fi. What it does, its limits and when to buy one.
 pillar: compare
 tags: [home nas, old android, file server, storage, nas server, android nas]
 cover: assets/blog/home-nas/cover-en.webp
