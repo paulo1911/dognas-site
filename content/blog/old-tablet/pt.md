@@ -3,7 +3,7 @@ slug: tablet-antigo-como-armazenamento-da-casa
 title: Tablet antigo parado? Transforme em armazenamento da casa
 summary: O tablet Android que ninguém mais usa tem tela grande, bateria generosa e espaço de sobra: ótimo para virar o servidor de arquivos da família.
 meta_title: Tablet antigo como armazenamento da casa | DogNAS
-meta_description: Como usar um tablet Android antigo como servidor de arquivos no Wi-Fi de casa, sem nuvem e sem mensalidade, com os cuidados de bateria e compatibilidade.
+meta_description: Tem um tablet velho parado? Use como servidor de arquivos no Wi-Fi de casa, sem nuvem e sem mensalidade, com os cuidados de bateria e compatibilidade.
 pillar: reuse
 tags: [tablet antigo, servidor de arquivos, armazenamento, android]
 cover: assets/blog/old-tablet/cover-pt.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-01
+updated: 2026-12-14
 ---
 Todo mundo tem um tablet na gaveta: o das crianças, o que ficou lento, o que foi trocado por um modelo novo. Ele costuma ter mais armazenamento que um celular antigo, uma tela grande e uma bateria maior. Tudo isso o torna um bom candidato a servidor de arquivos da casa.
 
