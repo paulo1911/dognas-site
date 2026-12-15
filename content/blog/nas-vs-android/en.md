@@ -1,9 +1,9 @@
 ---
 slug: traditional-nas-vs-android-server
-title: Traditional NAS or Android server: which to choose for your home
+title: Traditional NAS drive or Android server (old phone or tablet): which to choose
 summary: An honest comparison between a store-bought NAS and an old Android with DogNAS: what each does, what it costs and who it is for.
-meta_title: NAS vs Android server: which to choose at home | DogNAS
-meta_description: Compare a traditional NAS with an Android NAS server on an old phone: features, limits, cost and when each option makes sense at home.
+meta_title: NAS Drive vs Android Phone or Tablet: Which to Choose | DogNAS
+meta_description: NAS drive or an old Android phone or tablet as a server? Compare features, limits and cost, and see when each option makes sense at home.
 pillar: compare
 tags: [nas, android server, comparison, storage, nas server, android nas]
 cover: assets/blog/nas-vs-android/cover-en.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 "Do I need a NAS, or will an old Android do?" It is the question of anyone who wants to keep photos, videos and documents at home without relying on the cloud. The honest answer is: it depends on what you will store and how much it is worth to you. This comparison shows where each option shines and where it falls short.
 
@@ -76,4 +76,4 @@ Many people start with the Android they already have and, if the need grows, mov
 
 To see how to set yours up, read [a home NAS without buying a NAS](/en/blog/home-nas-without-buying-a-nas/) or the walkthrough in [how to turn an old Android into a file server](/en/blog/turn-old-android-into-file-server/).
 
-Keep reading: [NAS server on Android: the complete guide](/blog/android-nas-server-guide/), [turn an old Android into a file server](/blog/turn-old-android-into-file-server/), [home NAS without buying a NAS](/blog/home-nas-without-buying-a-nas/), [Android TV box as a home NAS](/blog/android-tv-box-as-home-server/).
+Keep reading: [NAS server on Android: the complete guide](/blog/android-nas-server-guide/), [repurpose an old smartphone as network storage](/blog/turn-old-android-into-file-server/), [old tablet as home storage](/blog/old-tablet-as-home-storage/), [home NAS without buying a NAS](/blog/home-nas-without-buying-a-nas/), [Android TV box as a home NAS](/blog/android-tv-box-as-home-server/).
