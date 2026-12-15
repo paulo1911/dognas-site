@@ -3,7 +3,7 @@ slug: nas-caseiro-sem-comprar-nas
 title: NAS doméstico sem comprar um NAS: use o Android que você já tem
 summary: Para guardar fotos, vídeos e documentos da família em casa, nem sempre é preciso comprar um NAS. Veja quando um Android antigo resolve e quando não.
 meta_title: NAS doméstico sem comprar um NAS: use um Android | DogNAS
-meta_description: Monte um servidor NAS no Android antigo, sem comprar equipamento e sem mensalidade. Veja o que ele faz bem, os limites e quando vale comprar um NAS.
+meta_description: Precisa comprar um NAS? Nem sempre: um Android antigo pode guardar suas fotos e arquivos em casa pelo Wi-Fi. O que faz, os limites e quando comprar um.
 pillar: compare
 tags: [nas doméstico, nas caseiro, android antigo, servidor de arquivos, armazenamento, servidor nas, android nas]
 cover: assets/blog/home-nas/cover-pt.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 Um NAS (armazenamento conectado à rede) é um pequeno servidor que guarda os seus arquivos e os entrega a qualquer aparelho da casa pelo Wi-Fi. É a ideia certa para quem cansou de pendrives, de celular sem espaço e de mensalidade de nuvem. O problema é que um NAS de prateleira, com disco, custa dinheiro e pede alguma configuração.
 

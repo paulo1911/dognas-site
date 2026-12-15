@@ -3,7 +3,7 @@ slug: reuse-old-laptop-hard-drive-as-storage
 title: Reuse an old laptop hard drive (or SSD) as a home NAS with an Android
 summary: The disk left over from a laptop can become the storage of a private home server run by an old Android. What to check, what you need, the steps, power and limits.
 meta_title: Reuse an Old Laptop Hard Drive as Home NAS Storage | DogNAS
-meta_description: How to reuse an old laptop hard drive or SSD as home NAS storage with an Android: check the disk, USB enclosure, OTG, power, format, steps and limits.
+meta_description: Got an old laptop drive in a drawer? Put it in a USB enclosure, plug it into an Android and share it over Wi-Fi. What you need, steps and limits.
 pillar: reuse
 tags: [laptop hard drive, reuse old hard drive, usb enclosure, usb otg, home nas, android nas, storage]
 cover: assets/blog/old-laptop-hdd/cover-en.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 **Yes: the hard drive or SSD from an old laptop can be the storage of a home NAS run by an old Android.** Put the disk in a USB enclosure, plug it into an Android that supports USB OTG, tell DogNAS to keep its files there, and your other devices reach it over Wi-Fi. This page covers what to check on the disk, what you need, the steps, the power problem and the limits.
 

@@ -2,8 +2,8 @@
 slug: what-to-do-with-an-old-android-phone
 title: Repurpose an old Android phone: 10 ideas and uses
 summary: Camera, webcam, media hub, file server and more: 10 uses for the Android sitting in a drawer, and how to pick the best one for you.
-meta_title: Repurpose an Old Android Phone: 10 Uses | DogNAS
-meta_description: Repurpose an old Android phone: 10 ideas, from network storage (a file server) and a security camera to a webcam or GPS. What each needs and its limits.
+meta_title: Repurpose an Old Android Phone: 10 Ideas and Uses | DogNAS
+meta_description: Old Android phone in a drawer? 10 ways to repurpose it, from network storage (a file server) to a security camera or webcam. What each needs and its limits.
 updated: 2026-12-14
 pillar: reuse
 tags: [old phone, reuse android, ideas, file server]

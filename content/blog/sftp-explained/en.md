@@ -3,7 +3,7 @@ slug: what-is-sftp-access-android-server
 title: SFTP server on Android: what it is and how to set one up
 summary: An SFTP server turns an Android phone into a private file server on your Wi-Fi. What it is, what you need, how to connect from a PC and a phone, and where it stops.
 meta_title: SFTP Server on Android: Set One Up on an Old Phone | DogNAS
-meta_description: How an SFTP server works on Android, what you need, how to connect from a PC or phone with FileZilla, WinSCP or Cyberduck, and what it does not do.
+meta_description: What is SFTP, and how do you run an SFTP server on Android? What you need, how to connect with FileZilla, WinSCP or Cyberduck, and what it does not do.
 pillar: sftp
 tags: [sftp server android, sftp, ssh, filezilla, winscp, file server, nas server]
 cover: assets/blog/sftp-explained/cover-en.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 An SFTP server on Android is an app that makes the phone answer file requests from other devices on your Wi-Fi, over an encrypted connection. Your files stay on the phone, and a PC, a Mac or another phone can list, upload, download and rename them with any SFTP app. DogNAS is that app: you install it on an old Android and it becomes a small private file server, with no cloud and no monthly fee.
 

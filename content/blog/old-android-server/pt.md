@@ -3,7 +3,7 @@ slug: transformar-android-antigo-em-servidor-de-arquivos
 title: Como transformar um Android antigo em servidor NAS
 summary: Aquele celular ou tablet parado na gaveta pode guardar as fotos, os vídeos e os documentos da casa pelo Wi-Fi, sem nuvem e sem mensalidade.
 meta_title: Android antigo vira servidor NAS em casa | DogNAS
-meta_description: Passo a passo para usar um celular ou tablet Android antigo como servidor NAS no Wi-Fi de casa, sem nuvem e sem mensalidade, com o DogNAS.
+meta_description: Um Android antigo pode ser seu servidor NAS caseiro? Passo a passo para usar um celular ou tablet no Wi-Fi de casa, sem nuvem e sem mensalidade.
 pillar: reuse
 tags: [android antigo, servidor de arquivos, nas doméstico, nas caseiro, sftp, servidor nas, android nas]
 cover: assets/blog/old-android-server/cover-pt.webp
@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 **Sim, um celular Android antigo pode ser um servidor doméstico para os seus arquivos.** Ele guarda fotos, vídeos e documentos e entrega aos seus outros aparelhos pelo Wi-Fi, sem nuvem. Não é um NAS completo: não tem RAID, não vira unidade de rede do Windows e nunca deve ser a sua única cópia.
 
