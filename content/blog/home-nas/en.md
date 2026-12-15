@@ -15,7 +15,7 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 A NAS (network-attached storage) is a small server that keeps your files and serves them to any device in the house over Wi-Fi. It is the right idea for anyone tired of USB sticks, full phones and cloud subscriptions. The catch is that a store-bought NAS with a disk costs money and takes some setup.
 
@@ -65,4 +65,4 @@ For most homes that just want photos, videos and documents in a safe place, the 
 
 Grab the device, install the server and connect your phone. In a few minutes, you have a home NAS.
 
-Keep reading: [NAS server on Android: the complete guide](/blog/android-nas-server-guide/), [turn an old Android into a file server](/blog/turn-old-android-into-file-server/), [traditional NAS or Android server](/blog/traditional-nas-vs-android-server/), [Android TV box as a home NAS](/blog/android-tv-box-as-home-server/).
+Keep reading: [NAS server on Android: the complete guide](/blog/android-nas-server-guide/), [repurpose an old smartphone as network storage](/blog/turn-old-android-into-file-server/), [traditional NAS or Android server](/blog/traditional-nas-vs-android-server/), [Android TV box as a home NAS](/blog/android-tv-box-as-home-server/).
