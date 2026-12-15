@@ -1,9 +1,9 @@
 ---
 slug: turn-old-android-into-file-server
-title: How to turn an old Android into a NAS server
+title: Repurpose an old smartphone as network storage: turn an Android into a NAS server
 summary: That phone or tablet sitting in a drawer can keep your home's photos, videos and documents over Wi-Fi, with no cloud and no monthly fee.
-meta_title: Turn an old Android into a home NAS server | DogNAS
-meta_description: Step-by-step guide to use an old Android phone or tablet as a NAS server on your home Wi-Fi, with no cloud and no monthly fee, using DogNAS.
+meta_title: Repurpose an Old Smartphone as Network Storage (NAS) | DogNAS
+meta_description: Repurpose an old smartphone as network storage: step-by-step guide to turn an Android into a home NAS over Wi-Fi, with its limits, no cloud or monthly fee.
 pillar: reuse
 tags: [old android, file server, home nas, sftp, nas server, android nas]
 cover: assets/blog/old-android-server/cover-en.webp
@@ -15,9 +15,9 @@ status: published
 translation_review: reviewed
 created: 2026-10-28
 published: 2026-10-28
-updated: 2026-12-03
+updated: 2026-12-14
 ---
-**Yes, an old Android phone can be a home server for your files.** It keeps photos, videos and documents and hands them to your other devices over Wi-Fi, with no cloud. It is not a full NAS: no RAID, no Windows network drive, and it should never be your only copy.
+**Yes, you can repurpose an old smartphone as network storage for your home.** An Android phone can be a home server for your files: it keeps photos, videos and documents and hands them to your other devices over Wi-Fi, with no cloud. It is not a full NAS: no RAID, no Windows network drive, and it should never be your only copy.
 
 > [!takeaways]
 > - **It can:** keep and serve files at home, pair with phones by QR Code and PIN, and be reached from a PC with an SFTP app.
@@ -71,6 +71,18 @@ The server shows connected clients and transfer speed in real time. On the phone
 
 On the Free plan, DogNAS manages up to 64 GB, with the Home profile plus 2 more profiles, and up to 3 paired devices. DogNAS Pro is a one-time purchase, with no subscription, and unlocks the device's whole storage. If you need more room, plug in an SD card or a USB drive.
 
+## Repurposing a smartphone as network storage: what to expect
+
+A phone is a small, quiet and low-power place to keep files, but it is not a purpose-built NAS drive. The limits that matter most:
+
+- **Wi-Fi sets the speed.** Files travel over your home network, so a weak signal or a crowded router slows everything down. Put the phone near the router when you can.
+- **Capacity is what the phone has.** Internal storage, plus an SD card or a USB drive if the device supports them. Several phones do not add up to one big drive: each one is its own server with its own files.
+- **No RAID, no second copy.** If the storage fails, the files on it are gone. Keep an independent copy of anything you cannot lose ([the 3-2-1 rule](/en/blog/keep-photos-without-relying-only-on-the-cloud/)).
+- **Android may stop background apps.** Some makers stop them to save battery, which can take the server offline.
+- **It reaches your devices at home.** Away from your Wi-Fi it is not reachable.
+
+If those limits are fine for photos, videos and documents, an old phone is a cheap place to start. If you need RAID or many people streaming at once, read [a traditional NAS or an Android server](/en/blog/traditional-nas-vs-android-server/) first.
+
 ## What to consider before you start
 
 - **It depends on the device.** Some makers limit background apps to save battery. If the server stops on its own, check the device's battery settings and the compatibility requirements.
@@ -112,6 +124,6 @@ It works best plugged in, and some makers stop background apps to save battery. 
 
 Dig out the old Android, install the server and connect your phone. In a few minutes, that drawer becomes your home storage.
 
-Keep reading: [NAS server on Android: the complete guide](/blog/android-nas-server-guide/), [home NAS without buying a NAS](/blog/home-nas-without-buying-a-nas/), [traditional NAS or Android server](/blog/traditional-nas-vs-android-server/), [Android TV box as a home NAS](/blog/android-tv-box-as-home-server/).
+Keep reading: [other ways to repurpose an old Android phone](/en/blog/what-to-do-with-an-old-android-phone/), [NAS server on Android: the complete guide](/blog/android-nas-server-guide/), [home NAS without buying a NAS](/blog/home-nas-without-buying-a-nas/), [traditional NAS or Android server](/blog/traditional-nas-vs-android-server/), [Android TV box as a home NAS](/blog/android-tv-box-as-home-server/).
 
 DogNAS is accessed over SFTP, not as a Windows network folder (SMB): see [what SFTP is](/blog/what-is-sftp-access-android-server/).

@@ -3,8 +3,8 @@ slug: what-to-do-with-an-old-android-phone
 title: Repurpose an old Android phone: 10 ideas and uses
 summary: Camera, webcam, media hub, file server and more: 10 uses for the Android sitting in a drawer, and how to pick the best one for you.
 meta_title: Repurpose an Old Android Phone: 10 Uses | DogNAS
-meta_description: 10 uses for an old Android phone, from a file server and security camera to a webcam or GPS. What each needs and where it falls short.
-updated: 2026-12-04
+meta_description: Repurpose an old Android phone: 10 ideas, from network storage (a file server) and a security camera to a webcam or GPS. What each needs and its limits.
+updated: 2026-12-14
 pillar: reuse
 tags: [old phone, reuse android, ideas, file server]
 cover: assets/blog/old-phone-ideas/cover-en.webp
@@ -51,11 +51,11 @@ Results depend on the device and the maker: some makers limit background apps to
 | Clock or photo frame | A stand | Yes | Almost none |
 | Document scanner | A scanning app | No | Almost none |
 
-## 1. Home file server
+## 1. Home file server (network storage)
 
-Turn the device into a place to keep and reach photos, videos and documents over Wi-Fi, with no cloud and no monthly fee for the storage. With **DogNAS**, you install the app, choose where to keep the files (internal storage, an SD card or a USB drive) and connect other phones with a QR Code and a PIN. Computers connect with an SFTP program such as FileZilla.
+Turn the device into network storage: a place to keep and reach photos, videos and documents over Wi-Fi, with no cloud and no monthly fee for the storage. With **DogNAS**, you install the app, choose where to keep the files (internal storage, an SD card or a USB drive) and connect other phones with a QR Code and a PIN. Computers connect with an SFTP program such as FileZilla.
 
-It is the idea that stays useful every day, because it keeps what is yours and needs no attention. What to know: it is a file server, not a backup and not a RAID, and the speed depends on your Wi-Fi and on the device. See the full walkthrough in [how to turn an old Android into a file server](/blog/turn-old-android-into-file-server/).
+It is the idea that stays useful every day, because it keeps what is yours and needs no attention. What to know: it is a file server, not a backup and not a RAID, and the speed depends on your Wi-Fi and on the device. See the full walkthrough in [how to repurpose an old smartphone as network storage](/blog/turn-old-android-into-file-server/).
 
 ## 2. Security camera or baby monitor
 
